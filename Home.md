@@ -15,8 +15,6 @@ I started the community bounding period on May 15th. I used the community bondin
     - `LightSampler` will remain the wrapper of the `LightTree`
     - `LightTree` takes the lights collected by `LightSampler` as arguments (It will be changed later)
     - `LightTree` and `LightSampler` old code are currently both executed
-## June 5<sup>th</sup> - June 9<sup>th</sup>
-* June5<sup>th</sup> - Fixing Issue #1435 with locale changes (GSoC unrelated)
 * Created a new source file `lighttypes.h/cpp` containing `LightSource` base class in order to store both non-physical lights (NPL) and emitting triangles (ET) into the tree under the same type and use the same interface
 * Implemented the retrieval of the `LightSource` position for both NPL and ET through `get_position()`
 
@@ -24,3 +22,6 @@ I started the community bounding period on May 15th. I used the community bondin
 * Tried to install Autodesk Maya on Ubuntu 16.04, but did not succeed because Maya was made with RedHat distribution in mind
     - tried to follow the steps given by http://lost-triangle.com/2016/09/05/install-maya-2017-on-ubuntu-16-04/
     - script execution ends in an endless loop when running the command `alien -cv *.rpm`
+
+## June 5<sup>th</sup> - June 9<sup>th</sup>
+* June5<sup>th</sup> - Fixing Issue #1435 with locale changes (GSoC unrelated)
