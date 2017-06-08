@@ -25,3 +25,11 @@ I started the community bounding period on May 15th. I used the community bondin
 
 ## June 5<sup>th</sup> - June 9<sup>th</sup>
 * June5<sup>th</sup> - Fixing Issue #1435 with locale changes (GSoC unrelated)
+
+* Building preliminary test scenes
+    - several_lights.appleseed - 11 light sources, both NPL and EM
+    - point_lights.appleseed - 4 point lights
+* LightTree partitioning
+    - Going through existing BVH SAH partitioner
+    - Learning about the existing partitioning and sorting code
+    - Implementing `MiddlePartitioner`
