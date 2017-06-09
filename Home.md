@@ -36,5 +36,5 @@ I started the community bounding period on May 15th. I used the community bondin
 * Decided to focus only on the NPLs for first
 ### Next week plan
 * Calculate node light energy
-* Use the tree for NPL light sampling
+* Update `LightSampler::sample()` to use the tree for NPL light sampling
 * Sort unit testing
