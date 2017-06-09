@@ -30,6 +30,10 @@ I started the community bounding period on May 15th. I used the community bondin
     - several_lights.appleseed - 11 light sources, both NPL and EM
     - point_lights.appleseed - 4 point lights
 * LightTree partitioning
-    - Going through existing BVH SAH partitioner
+    - Going through the existing BVH SAH partitioner
     - Learning about the existing partitioning and sorting code
     - Implementing `MiddlePartitioner`
+* Decided to focus only on the NPLs for first
+### Next week plan
+* Calculate node light energy
+* Use the tree for NPL light sampling
