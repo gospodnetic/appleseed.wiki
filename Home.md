@@ -38,3 +38,9 @@ I started the community bounding period on May 15th. I used the community bondin
 * Calculate node light energy
 * Update `LightSampler::sample()` to use the tree for NPL light sampling
 * Sort unit testing
+
+## June 12<sup>st</sup> – June 16<sup>th</sup>
+* Extend existing `Node` from `bvh_node.h` with `LightTreeNode` template class
+    - Allow node expansion by different parameters
+    - Currently expanded with `m_node_energy`
+* Implementation of `update_nodes_energy()` and `update_energy()` - recursive update of total light energy for each node
