@@ -6,22 +6,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 [May 31<sup>st</sup> – June 2<sup>nd</sup>](https://github.com/gospodnetic/appleseed/wiki/May-31st-%E2%80%93-June-2nd)
 
-
-## June 5<sup>th</sup> - June 9<sup>th</sup>
-* June5<sup>th</sup> - Fixing Issue #1435 with locale changes (GSoC unrelated)
-
-* Building preliminary test scenes
-    - several_lights.appleseed - 11 light sources, both NPL and EM
-    - point_lights.appleseed - 4 point lights
-* LightTree partitioning
-    - Going through the existing BVH SAH partitioner
-    - Learning about the existing partitioning and sorting code
-    - Implementing `MiddlePartitioner`
-* Decided to focus only on the NPLs for first
-### Next week plan
-* Calculate node light energy
-* Update `LightSampler::sample()` to use the tree for NPL light sampling
-* Sort unit testing
+[June 5<sup>th</sup> - June 9<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-5th---June-9th)
 
 ## June 12<sup>st</sup> – June 16<sup>th</sup>
 * Extend existing `Node` from `bvh_node.h` with `LightTreeNode` template class
