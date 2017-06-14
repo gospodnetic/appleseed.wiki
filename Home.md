@@ -50,6 +50,7 @@ I started the community bounding period on May 15th. I used the community bondin
     - light probability is hard coded at the moment
 * constructed a test scene containing one point light
 * `sample()` tested for the test scene containing one point light - works, yaaay
+
 ![CDF sample](http://imgur.com/lp8qNGu.png)
 
 CDF sample
