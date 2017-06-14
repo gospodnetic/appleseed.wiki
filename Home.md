@@ -13,7 +13,7 @@ I started the community bounding period on May 15th. I used the community bondin
 * Created a new source file `lighttree.h/cpp` for `LightTree` implementation
 * Placed the `LightTree` class into the `LightSampler`
     - `LightSampler` will remain the wrapper of the `LightTree`
-    - `LightTree` takes the lights collected by `LightSampler` as arguments (It will be changed later)
+    - `LightTree` takes the lights collected by the `LightSampler` as arguments (It will be changed later)
     - `LightTree` and `LightSampler` old code are currently both executed
 * Created a new source file `lighttypes.h/cpp` containing `LightSource` base class in order to store both non-physical lights (NPL) and emitting triangles (ET) into the tree under the same type and use the same interface
 * Implemented the retrieval of the `LightSource` position for both NPL and ET through `get_position()`
@@ -44,3 +44,14 @@ I started the community bounding period on May 15th. I used the community bondin
     - Allow node expansion by different parameters
     - Currently expanded with `m_node_energy`
 * Implementation of `update_nodes_energy()` and `update_energy()` - recursive update of total light energy for each node
+* LightTree traversal using `LightTree::sample()` function
+    - function returns index of the closest light
+    - currently it is an index of light in `m_light_sources` and it corresponds to the `m_non_physical_lights` only because it is the only light source type used - **should be fixed!**
+    - light probability is hard coded at the moment
+* constructed a test scene containing one point light
+* `sample()` tested for the test scene containing one point light - works, yaaay
+
+###Currently working on:
+* light probability
+* proper light indexing
+* testing for more than one light
