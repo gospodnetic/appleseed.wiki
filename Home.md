@@ -28,6 +28,10 @@ CDF sample
 
 LightTree sample
 
+* added `ShadingPoint` to `LightSampler`
+    - overloaded `sample()` and `sample_non_physical_lights()` so that they can be used with or without shading point info
+    - pass shading point info from the `DirectLightingIntegrator` to the `LightSampler`
+
 ### Currently working on:
 * light probability
 * proper light indexing
