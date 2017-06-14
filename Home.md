@@ -31,7 +31,15 @@ LightTree sample
 * added `ShadingPoint` to `LightSampler`
     - overloaded `sample()` and `sample_non_physical_lights()` so that they can be used with or without shading point info
     - pass shading point info from the `DirectLightingIntegrator` to the `LightSampler`
-* tested `LightTree::sample()`
+* tested `LightTree::sample()` for two point lights placed at opposite sides along the z-axis
+
+![CDF sample](http://imgur.com/rHyWcSo.png)
+
+CDF sample
+
+![LightTree sample](http://i.imgur.com/RYTlGE7.png)
+
+LightTree sample
 
 ### Currently working on:
 * light probability
