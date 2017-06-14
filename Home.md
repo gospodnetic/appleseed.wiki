@@ -37,7 +37,7 @@ LightTree sample
 
 CDF sample
 
-![LightTree sample](http://i.imgur.com/RYTlGE7.png)
+![LightTree sample](http://i.imgur.com/7r6noKh.png)
 
 LightTree sample
 
