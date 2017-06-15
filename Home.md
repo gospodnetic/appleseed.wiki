@@ -41,6 +41,16 @@ CDF sample
 
 LightTree sample
 
+* Added probability
+    - weight function is the inverse squared distance fallof
+    - node with higher probability is chosen to be traversed
+    - still missing Nathan-s `n` variable introducing randomness
+    - result (underneath) seems to be a bit brighter on the right of the box, but **still biased**
+
+![LightTree with probability](http://i.imgur.com/zJ3vZIv.png)
+
+LightTree with probability
+
 ### Currently working on:
 * light probability
 * proper light indexing
