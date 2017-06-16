@@ -51,6 +51,14 @@ LightTree sample
 
 LightTree with probability
 
+* Introduced `random_criteria` when choosing lights (Nathan's `n` variable)
+    - produced very similar results to CDF sampling
+    - still more variance in the image than from CDF sampling
+
+![LightTree with random criteria](http://i.imgur.com/vTx1xRA.png) 
+
+LightTree with random criteria
+
 ### Currently working on:
 * light probability
 * proper light indexing
