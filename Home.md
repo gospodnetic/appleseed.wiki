@@ -75,6 +75,17 @@ LightTree sample noise free
 
 CDF sample noise free
 
+* Removed recursive tree traversal and used iteration
+* Tested `LightTree::sample()` on more than two lights
+    - occurrence of fireflies
+    - one light is completely ignored
+
+![CDF sample](http://i.imgur.com/UBKMJIT.png) 
+
+CDF sample
+
+![LightTree sample](http://i.imgur.com/Tyubs7G.png)
+
 ### Currently working on:
 * proper light indexing
 * testing for more than one light
