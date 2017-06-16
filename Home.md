@@ -89,5 +89,7 @@ CDF sample
 LightTree sample
 
 ### Currently working on:
-* proper light indexing
+
 * testing for more than one light
+    - fix fireflies
+* proper light indexing
