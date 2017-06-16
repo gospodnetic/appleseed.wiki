@@ -42,7 +42,7 @@ CDF sample
 LightTree sample
 
 * Added probability
-    - weight function is the inverse squared distance fallof
+    - weight function is the inverse squared distance falloff
     - node with higher probability is chosen to be traversed
     - still missing Nathan-s `n` variable introducing randomness
     - result (underneath) seems to be a bit brighter on the right of the box, but **still biased**
@@ -54,12 +54,27 @@ LightTree with probability
 * Introduced `random_criteria` when choosing lights (Nathan's `n` variable)
     - produced very similar results to CDF sampling
     - still more variance in the image than from CDF sampling
+    - **no longer biased**
 
 ![LightTree with random criteria](http://i.imgur.com/vTx1xRA.png) 
 
 LightTree with random criteria
 
+* Replaced inverse squared distance falloff with inverse surface area with bbox evaluated as a sphere
+    - matches CDF sampling for two lights
+
+![LightTree inverse surface area](http://i.imgur.com/ewd861h.png)
+
+LightTree inverse surface area
+
+![LightTree sample noise free](http://i.imgur.com/KuZJgyK.png)
+
+LightTree sample noise free
+
+![CDF sample noise free](http://i.imgur.com/NbPSDlR.png)
+
+CDF sample noise free
+
 ### Currently working on:
-* light probability
 * proper light indexing
 * testing for more than one light
