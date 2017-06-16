@@ -86,6 +86,8 @@ CDF sample
 
 ![LightTree sample](http://i.imgur.com/Tyubs7G.png)
 
+LightTree sample
+
 ### Currently working on:
 * proper light indexing
 * testing for more than one light
