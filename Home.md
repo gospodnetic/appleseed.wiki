@@ -88,8 +88,14 @@ CDF sample
 
 LightTree sample
 
+* `LightTree::sample()` on more than two lights
+    - One of the problems could be the faulty partitioner
+    - Found out that the `MiddlePartitioner` is actually not working correctly and produces unbalanced tree
+
 ### Currently working on:
 
+* unit tests for `MiddlePartitioner`
+* fixing `MiddlePartitioner`
 * testing for more than one light
     - fix fireflies
 * proper light indexing
