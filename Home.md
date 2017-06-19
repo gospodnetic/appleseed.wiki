@@ -29,6 +29,10 @@ LightTree sample
 
 LightTree with balanced `MiddlePartitioner`
 
+![LightTree](http://i.imgur.com/gNJoz5e.png)
+
+LightTree converging
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
