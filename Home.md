@@ -26,6 +26,7 @@ LightTree sample
 * Fixed the tree middle partitioner to produce a balanced tree
 
 ![LightTree](http://i.imgur.com/7Z352nZ.png)
+
 LightTree with balanced `MiddlePartitioner`
 
 ### Currently working on:
