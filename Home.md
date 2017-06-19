@@ -16,7 +16,6 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 CDF sample
 
 ![LightTree sample](http://i.imgur.com/Tyubs7G.png)
-
 LightTree sample
 -------------------------------------------------------
 
