@@ -12,7 +12,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 -------------------------------------------------------
 
-### Last week
+### Last week results
 ![CDF sample](http://i.imgur.com/UBKMJIT.png) 
 
 CDF sample
