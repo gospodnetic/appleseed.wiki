@@ -51,6 +51,25 @@ Converging
 
 Converging
 
+-------------------------------------------------------
+
+Comparison of different partitioners at 16 samples per pixel and diffuse bounce set to 0
+
+![Middle](http://i.imgur.com/r0HO0RK.png)
+
+`MiddlePartitioner`
+
+
+![Mean](http://i.imgur.com/rpiuAMR.png)
+
+`MeanPartitioner`
+
+
+![SAH](http://i.imgur.com/dsZwNwU.png)
+
+`SAHPartitioner`
+
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
