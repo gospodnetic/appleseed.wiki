@@ -54,7 +54,7 @@ Converging
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
-* fixing `MiddlePartitioner`
+* adding projected solid angle light evaluation
 * testing for more than one light
     - fix fireflies
 * proper light indexing
