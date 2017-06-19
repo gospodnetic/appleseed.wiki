@@ -43,7 +43,7 @@ LightTree converging
 
 Converging
 
-![LT](http://i.imgur.com/WwUSTUJ.png)
+![LT](http://i.imgur.com/ke6k9So.png)
 
 `probability = m_node_energy * inverse_distance_falloff`
 
