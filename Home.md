@@ -33,6 +33,16 @@ LightTree with balanced `MiddlePartitioner`
 
 LightTree converging
 
+* Added the `inverse_distance_falloff again into the probability calculation
+
+![LT](http://i.imgur.com/qjkEQGG.png)
+
+`probability = m_node_energy * inverse_distance_falloff * inverse_surface_area;`
+
+![LT](http://i.imgur.com/WwUSTUJ.png)
+
+Converging
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
