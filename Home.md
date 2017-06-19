@@ -43,6 +43,14 @@ LightTree converging
 
 Converging
 
+![LT](http://i.imgur.com/WwUSTUJ.png)
+
+`probability = m_node_energy * inverse_distance_falloff`
+
+![LT](http://i.imgur.com/Z1WZhvT.png)
+
+Converging
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
