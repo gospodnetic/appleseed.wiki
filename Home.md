@@ -53,6 +53,10 @@ Converging
 
 -------------------------------------------------------
 
+![CDF](http://i.imgur.com/TMzIVP3.png)
+
+CDF at 16 samples per pixel and diffuse bounce set to 0
+
 Comparison of different partitioners at 16 samples per pixel and diffuse bounce set to 0
 
 ![Middle](http://i.imgur.com/r0HO0RK.png)
