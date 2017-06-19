@@ -10,6 +10,21 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 4. [June 12<sup>st</sup> – June 16<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-12st%E2%80%93June-16th)
 
+--------------Last week-------------------------------
+![CDF sample](http://i.imgur.com/UBKMJIT.png) 
+
+CDF sample
+
+![LightTree sample](http://i.imgur.com/Tyubs7G.png)
+
+LightTree sample
+-------------------------------------------------------
+
+* Fixed the tree middle partitioner to produce a balanced tree
+
+![LightTree](http://i.imgur.com/7Z352nZ.png)
+LightTree with balanced `MiddlePartitioner`
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
