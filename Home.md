@@ -141,10 +141,16 @@ Converging
 
 Converging
 
+-----
+
+* Created unit tests for `MiddlePartitioner`
+    - in 2d with ASCII graphics
+
+* Tested for more than 2 lights
+    - fireflies occur due to probability being evaluated only based on the distance of the light
+    - sampling artifacts appear for samples in between two lights of the same intensity
+
 ### Currently working on:
 
-* unit tests for `MiddlePartitioner`
 * adding projected solid angle light evaluation
-* testing for more than one light
-    - fix fireflies
 * proper light indexing
