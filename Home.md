@@ -73,6 +73,19 @@ Comparison of different partitioners at 16 samples per pixel and diffuse bounce 
 
 `SAHPartitioner`
 
+----------------------------
+
+* Fixed a bug when calculating node energy (only the red component was used)
+* Compared use of luminance for node energy value to luminance approximation (spectrum average)
+    - luminance produces slightly less noise in blue area (we can ignore it for now)
+
+![Luminance](http://i.imgur.com/AghFRLK.png)
+
+Luminance
+
+![Luminance approximation](http://i.imgur.com/TWG8eFU.png)
+
+Luminance approximation
 
 ### Currently working on:
 
