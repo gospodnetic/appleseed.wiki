@@ -87,6 +87,32 @@ Luminance
 
 Luminance approximation
 
+* Fixed distance falloff bug - distance between the sampling point and the bbox was squared twice
+
+#### Rendering results for the 4 colored lights test scene:
+
+![16sppx](http://i.imgur.com/ZFCnojF.png)
+
+1 sppx
+
+![Converging](http://i.imgur.com/m3wU1NC.png)
+
+Converging
+
+#### Rendering results for the 3 white point lights test scene:
+
+![1sppx](http://i.imgur.com/nMrH7Ns.png)
+
+1sppx
+
+![16sppx](http://i.imgur.com/FtwpBJI.png)
+
+16sppx
+
+![Converging](http://i.imgur.com/Vya1Du6.png)
+
+Converging
+
 ### Currently working on:
 
 * unit tests for `MiddlePartitioner`
