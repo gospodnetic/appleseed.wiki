@@ -99,6 +99,17 @@ Luminance approximation
 
 Converging
 
+---
+*CDF reference*
+
+![1sppx](http://i.imgur.com/gmbFjJw.png)
+
+1sppx
+
+![Converging](http://i.imgur.com/nL1aB2I.png)
+
+Converging
+
 #### Rendering results for the 3 white point lights test scene:
 
 ![1sppx](http://i.imgur.com/nMrH7Ns.png)
@@ -110,6 +121,23 @@ Converging
 16sppx
 
 ![Converging](http://i.imgur.com/Vya1Du6.png)
+
+Converging
+
+
+---
+*CDF reference*
+
+![1sppx](http://i.imgur.com/jeMWN7q.png)
+
+1sppx
+
+![16sppx](http://i.imgur.com/C5R7nCU.png)
+
+16sppx
+
+
+![Converging](http://i.imgur.com/b2V0dhD.png)
 
 Converging
 
