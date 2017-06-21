@@ -147,10 +147,19 @@ Converging
     - in 2d with ASCII graphics
 
 * Tested for more than 2 lights
-    - fireflies occur due to probability being evaluated only based on the distance of the light
+    - <s>fireflies occur due to probability being evaluated only based on the distance of the light</s>
     - sampling artifacts appear for samples in between two lights of the same intensity
+* Nathan produced test images with probability being evaluated only based on the distance of the light - it doesn't produce a bug
+
+![10spp](http://perm.cessen.com/2017/light_sampling/10spp_light_tree.png)
+10spp
+
+
+![1spp](http://perm.cessen.com/2017/light_sampling/1spp_light_tree.png)
+1spp
 
 ### Currently working on:
 
+* VPython visualization of LightTree structure
 * adding projected solid angle light evaluation
 * proper light indexing
