@@ -122,7 +122,12 @@ Sample point (*)
 
 CDF           |  LightTree
 :-------------------------:|:-------------------------:
+light probability = 0.25 1spp  |  light probability = 0.25 1spp
 ![](http://i.imgur.com/iKuBYAA.png)  |  ![](http://i.imgur.com/eJbcHze.png)
+
+light probability = 0.25 10spp  |  light probability = 0.25 10spp
+![](http://i.imgur.com/5D3giNc.png)  |  ![](http://i.imgur.com/6c83l4e.png)
+
 
 ### Currently working on:
 
