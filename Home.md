@@ -119,6 +119,8 @@ Sample point (*)
 * The light probabilities seem to be consistent to expectations everywhere.
 * The tested firefly `(*)` point chose the light `1` but that can be explained by `s`
 * If I force the tree to split the nodes so that lights `1` and `2` are in the same volume, the same problem appears around that center
+* If I use fixed light probability for the chosen lights, the image brightness differs
+* CDF, normally uses 0.25 probability so I compared both CDF and LightTree with fixed probability values
 
 CDF           |  LightTree
 :-------------------------:|:-------------------------:
