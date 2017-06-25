@@ -158,8 +158,13 @@ Converging
 ![1spp](http://perm.cessen.com/2017/light_sampling/1spp_light_tree.png)
 1spp
 
+* Visualized LightTree structure using VPython
+    - found a minor bug when defining NLS volume box (AABB constructor arguments min and max were switched)
+
+* Determined that tree structure looks good and probability calculations seem to be calculated as expected.
+
 ### Currently working on:
 
-* VPython visualization of LightTree structure
+* Finding a source of artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
 * proper light indexing
