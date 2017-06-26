@@ -213,6 +213,9 @@ Sample point (*)
     <td align="center" colspan="2">light distance based CDF sampling function</td>
   </tr>
   <tr>
+    <td align="center" colspan="2">light attenaution = 1 / distance^2</td>
+  </tr>
+  <tr>
     <td align="center">1spp</td>
     <td align="center">10spp</td>
   </tr>
