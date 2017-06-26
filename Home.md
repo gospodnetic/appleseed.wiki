@@ -200,6 +200,13 @@ Sample point (*)
   </tr>
 </table>
 
+----
+### Distance based CDF sampling function
+
+* Function developed as a tool to compare the effects of light attenuation calculation has on light probability values
+
+
+
 ### Currently working on:
 
 * Finding the source of the artifacts appearing on the images rendered using LightTree
