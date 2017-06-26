@@ -276,6 +276,77 @@ Sample point (*)
     <td><img src="http://i.imgur.com/WPKO5ao.png"></td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th align="center" colspan="2">4 white point lights of the same intensity</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">light distance based CDF sampling function</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">light attenuation = 1 / d</td>
+  </tr>
+  <tr>
+    <td align="center">1spp</td>
+    <td align="center">10spp</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 0</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/4Mb6yRK.png"></td>
+    <td><img src="http://i.imgur.com/INeWJxb.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-6</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/MOICw3D.png"</td>
+    <td><img src="http://i.imgur.com/tI3s0FL.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-5</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/28AA9Lk.png"</td>
+    <td><img src="http://i.imgur.com/v07lIbG.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-4</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/ocbdbXo.png"</td>
+    <td><img src="http://i.imgur.com/olxKAHi.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-3</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/tvvtYha.png"></td>
+    <td><img src="http://i.imgur.com/TCGf0mF.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-2</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/v2l5ekc.png"></td>
+    <td><img src="http://i.imgur.com/6stCrGi.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-1</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/vNpqzEj.png"></td>
+    <td><img src="http://i.imgur.com/LU18ENW.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/Zo9vQt9.png"></td>
+    <td><img src="http://i.imgur.com/wrxo3XK.png"></td>
+  </tr>
+</table>
 
 ### Currently working on:
 
