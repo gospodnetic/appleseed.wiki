@@ -122,18 +122,10 @@ Sample point (*)
 * If I use fixed light probability for the chosen lights, the image brightness differs
 * CDF, normally uses 0.25 probability so I compared both CDF and LightTree with fixed probability values
 
-CDF           |  LightTree
-:-------------------------:|:-------------------------:
-light probability = 0.25 1spp  |  light probability = 0.25 1spp
-![](http://i.imgur.com/iKuBYAA.png)  |  ![](http://i.imgur.com/eJbcHze.png)
-light probability = 0.25 10spp  |  light probability = 0.25 10spp
-![](http://i.imgur.com/5D3giNc.png)  |  ![](http://i.imgur.com/6c83l4e.png)
-light probability = 1.0 1spp  |  light probability = 1.0 1spp
-![](http://i.imgur.com/9U8nmda.png)  |  ![](http://i.imgur.com/IhAUdMd.png)
-light probability = 1.0 10spp  |  light probability = 1.0 10spp
-![](http://i.imgur.com/xsKPwXb.png)  |  ![](http://i.imgur.com/9pY0lzq.png)
-
 <table>
+  <tr>
+    <th colspan="2">4 colored point lights</td>
+  </tr>
   <tr>
     <td>CDF</td>
     <td>LightTree</td>
@@ -165,6 +157,44 @@ light probability = 1.0 10spp  |  light probability = 1.0 10spp
   <tr>
     <td><img src="http://i.imgur.com/xsKPwXb.png"></td>
     <td><img src="http://i.imgur.com/9pY0lzq.png"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">4 colored point lights</td>
+  </tr>
+  <tr>
+    <td>CDF</td>
+    <td>LightTree</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 0.25 1spp</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/CAi7uSg.png"/td>
+    <td><img src="http://i.imgur.com/a1shwzy.png"</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 0.25 10spp</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/OjszC0J.png"</td>
+    <td><img src="http://i.imgur.com/B70RtqR.png"</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 1.0 1spp</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/FNYVD9h.png"</td>
+    <td><img src="http://i.imgur.com/sfZ84xA.png"</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 1.0 10spp</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/Zsmaovs.png"></td>
+    <td><img src="http://i.imgur.com/p0IPppV.png"></td>
   </tr>
 </table>
 
