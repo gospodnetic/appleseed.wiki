@@ -163,8 +163,8 @@ light probability = 1.0 10spp  |  light probability = 1.0 10spp
     <td colspan="2">light probability = 1.0 10spp</td>
   </tr>
   <tr>
-    <td>src="http://i.imgur.com/xsKPwXb.png"</td>
-    <td>src="http://i.imgur.com/9pY0lzq.png"</td>
+    <td><img src="http://i.imgur.com/xsKPwXb.png"></td>
+    <td><img src="http://i.imgur.com/9pY0lzq.png"></td>
   </tr>
 </table>
 
