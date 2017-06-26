@@ -205,7 +205,74 @@ Sample point (*)
 
 * Function developed as a tool to compare the effects of light attenuation calculation has on light probability values
 
-
+<table>
+  <tr>
+    <th align="center" colspan="2">4 white point lights of the same intensity</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">light distance based CDF sampling function</td>
+  </tr>
+  <tr>
+    <td align="center">1spp</td>
+    <td align="center">10spp</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 0</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/jejNLR4.png"></td>
+    <td><img src="http://i.imgur.com/0KDnt1m.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-6</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/QRQFS27.png"</td>
+    <td><img src="http://i.imgur.com/tgYSpSR.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-5</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/dLHDVGl.png"</td>
+    <td><img src="http://i.imgur.com/3HqCTuw.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-4</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/qnnQb5A.png"</td>
+    <td><img src="http://i.imgur.com/VLYVXxo.png"</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-3</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/ZdFBzee.png"></td>
+    <td><img src="http://i.imgur.com/M9BWGy6.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-2</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/zKJQmGz.png"></td>
+    <td><img src="http://i.imgur.com/W7KL1v3.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0e-1</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/Vqrp9Tk.png"></td>
+    <td><img src="http://i.imgur.com/MKAxTja.png"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">capp value 1.0</td>
+  </tr>
+  <tr>
+    <td><img src="http://i.imgur.com/aDr0KGD.png"></td>
+    <td><img src="http://i.imgur.com/WPKO5ao.png"></td>
+  </tr>
+</table>
 
 ### Currently working on:
 
