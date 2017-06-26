@@ -124,35 +124,35 @@ Sample point (*)
 
 <table>
   <tr>
-    <th colspan="2">4 colored point lights</td>
+    <th align="center" colspan="2">4 colored point lights</td>
   </tr>
   <tr>
     <td>CDF</td>
     <td>LightTree</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 0.25 1spp</td>
+    <td align="center" colspan="2">light probability = 0.25 1spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/iKuBYAA.png"/td>
     <td><img src="http://i.imgur.com/eJbcHze.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 0.25 10spp</td>
+    <td align="center" colspan="2">light probability = 0.25 10spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/5D3giNc.png"</td>
     <td><img src="http://i.imgur.com/6c83l4e.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 1.0 1spp</td>
+    <td align="center" colspan="2">light probability = 1.0 1spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/9U8nmda.png"</td>
     <td><img src="http://i.imgur.com/IhAUdMd.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 1.0 10spp</td>
+    <td align="center" colspan="2">light probability = 1.0 10spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/xsKPwXb.png"></td>
@@ -162,35 +162,35 @@ Sample point (*)
 
 <table>
   <tr>
-    <th colspan="2">4 colored point lights</td>
+    <th align="center" colspan="2">4 white point lights of the same intensity</td>
   </tr>
   <tr>
     <td>CDF</td>
     <td>LightTree</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 0.25 1spp</td>
+    <td align="center" colspan="2">light probability = 0.25 1spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/CAi7uSg.png"/td>
     <td><img src="http://i.imgur.com/a1shwzy.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 0.25 10spp</td>
+    <td align="center" colspan="2">light probability = 0.25 10spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/OjszC0J.png"</td>
     <td><img src="http://i.imgur.com/B70RtqR.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 1.0 1spp</td>
+    <td align="center" colspan="2">light probability = 1.0 1spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/FNYVD9h.png"</td>
     <td><img src="http://i.imgur.com/sfZ84xA.png"</td>
   </tr>
   <tr>
-    <td colspan="2">light probability = 1.0 10spp</td>
+    <td align="center" colspan="2">light probability = 1.0 10spp</td>
   </tr>
   <tr>
     <td><img src="http://i.imgur.com/Zsmaovs.png"></td>
