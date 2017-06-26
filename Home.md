@@ -127,8 +127,8 @@ Sample point (*)
     <th align="center" colspan="2">4 colored point lights</td>
   </tr>
   <tr>
-    <td>CDF</td>
-    <td>LightTree</td>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
   </tr>
   <tr>
     <td align="center" colspan="2">light probability = 0.25 1spp</td>
@@ -165,8 +165,8 @@ Sample point (*)
     <th align="center" colspan="2">4 white point lights of the same intensity</td>
   </tr>
   <tr>
-    <td>CDF</td>
-    <td>LightTree</td>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
   </tr>
   <tr>
     <td align="center" colspan="2">light probability = 0.25 1spp</td>
