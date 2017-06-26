@@ -2,7 +2,7 @@
 # Weekly Report on Many-light Sampling Method
 Goal of the project is to integrate the new many-light sampling algorithm proposed by Nathan Veghdal
 
-1. [May 15<sup>th</sup> - May 30<sup>th</sup> (Community Bonding Period)](https://github.com/gospodnetic/appleseed/wiki/May-15th---May-30th-(Community-Bonding-Period))
+1. [May 15<sup>th</sup> - May 30<sup>th</sup> (Community Bonding Period)](https://github.com/gospodnetic/appleseed/wiki/May-15th----May-30th-(Community-Bonding-Period))
 
 2. [May 31<sup>st</sup> – June 2<sup>nd</sup>](https://github.com/gospodnetic/appleseed/wiki/May-31st-%E2%80%93-June-2nd)
 
