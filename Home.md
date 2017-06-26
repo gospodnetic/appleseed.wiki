@@ -133,6 +133,40 @@ light probability = 1.0 1spp  |  light probability = 1.0 1spp
 light probability = 1.0 10spp  |  light probability = 1.0 10spp
 ![](http://i.imgur.com/xsKPwXb.png)  |  ![](http://i.imgur.com/9pY0lzq.png)
 
+<table>
+  <tr>
+    <td>CDF</td>
+    <td>LightTree</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 0.25 1spp</td>
+  </tr>
+  <tr>
+    <td>![](http://i.imgur.com/iKuBYAA.png</td>
+    <td>![](http://i.imgur.com/eJbcHze.png)</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 0.25 10spp</td>
+  </tr>
+  <tr>
+    <td>![](http://i.imgur.com/5D3giNc.png)</td>
+    <td>![](http://i.imgur.com/6c83l4e.png)</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 1.0 1spp</td>
+  </tr>
+  <tr>
+    <td>![](http://i.imgur.com/9U8nmda.png)</td>
+    <td>![](http://i.imgur.com/IhAUdMd.png)</td>
+  </tr>
+  <tr>
+    <td colspan="2">light probability = 1.0 10spp</td>
+  </tr>
+  <tr>
+    <td>![](http://i.imgur.com/xsKPwXb.png)</td>
+    <td>![](http://i.imgur.com/9pY0lzq.png)</td>
+  </tr>
+</table>
 
 ### Currently working on:
 
