@@ -328,6 +328,9 @@ Sample point (*)
     <th colspan = "3">Result comparison for 20x20 point white light scene</th>
 </tr>
 <tr>
+    <th colspan = "3" align="center">1spp</th>
+</tr>
+<tr>
     <td align="center">Original CDF</td>
     <td align="center">Distance based CDF</td>
     <td align="center">LightTree</td>
