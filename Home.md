@@ -313,11 +313,35 @@ Sample point (*)
     <td><img src="http://i.imgur.com/FF0xskx.png"></td>
     <td><img src="http://i.imgur.com/5BFLlOI.png"></td>
 </tr>
-</table
+</table>
+
+* Created an `appleseed.python` based generator of grid point lights test scenes
+* Created a 20x20 whit point lights test scene
+* Tested 20x20 scene with
+    - standard CDF sampling function
+    - distance based CDF sampling function
+    - LightTree sampling function
+
+
+<table>
+<tr>
+    <th colspan = "3">Result comparison for 20x20 point white light scene</th>
+</tr>
+<tr>
+    <td align="center">Original CDF</td>
+    <td align="center">Distance based CDF</td>
+    <td align="center">LightTree</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/pTALf4q.png"></td>
+    <td><img src="http://i.imgur.com/5Jm6TFZ.png"></td>
+    <td><img src="http://i.imgur.com/IVNgSHT.png"></td>
+</tr>
+</table>
 
 ### Currently working on:
 
-* creating 20 point lights test scene
+
 * Finding the source of the artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
 * proper light indexing
