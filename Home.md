@@ -296,8 +296,13 @@ Sample point (*)
   </tr>
 </table>
 
+* Current conclusion on the source of the bug
+    - The source of these fireflies is probably the fact that the samples are too close to the center of the bvh node and therefore the algorithm really focuses on the lights which are within that node, leaving basically no room left for the other lights to have some probability
+
 ### Currently working on:
 
+* Using appleseed python for creation of test scenes
+* creating 20 point lights test scene
 * Finding the source of the artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
 * proper light indexing
