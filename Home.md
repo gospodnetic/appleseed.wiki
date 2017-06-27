@@ -303,11 +303,11 @@ Sample point (*)
 
 <table>
 <tr>
-    <th colspan = "2">Comparison of Franz's 4/light test scene to the one I created using python</th>
+    <th colspan = "2">Comparison of Franz's 4-light test scene to the one I created using python</th>
 </tr>
 <tr>
-    <td>Original</td>
-    <td>Python generated</td>
+    <td align="center">Original</td>
+    <td align="center">Python generated</td>
 </tr>
 <tr>
     <td><img src="http://i.imgur.com/FF0xskx.png"></td>
