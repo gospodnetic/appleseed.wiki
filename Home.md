@@ -343,6 +343,105 @@ Sample point (*)
 </table>
 
 * Built Psychopath
+* Created output of probabilities in psychopath rust
+* Compared appleseed to psychopath probability values at the same points of the scene
+
+```
+The box represents the 4 point lights test scene                
+[x] - marks lights              
+(x) - marks sampling points for which I have extracted the exact values             
+(*) - one firefly               
+                
+- all the sampling points are precisely picked pixels of laying on the plane                
+- NOTE that psychopath splits the bboxes around y-axis if the bbox extent is the same               
+        hence the sample point (a) from appleseed corresponds to the sample point (b)               
+        from psychopath and vice versa              
+                
+        appleseed                                                   psychopath              
+                
+ -------------.-------------                       |               -------------.-------------      
+|             .             |                      |              |             .             |     
+|             .             |                      |              |             .             |     
+|     [0]    (a)    [1]     |                      |              |     [3]    (a)    [2]     |     
+|             .             |                      |              |             .             |     
+|        (*)  .             |                      |              |        (*)  .             |     
+|.....(b)....(c)............|                      |              |.....(b)....(c)............|     
+|             .             |                      |              |             .             |     
+|             .             |                      |              |             .             |     
+|     [3]     .     [2]     |                      |              |     [0]     .     [1]     |     
+|             .             |                      |              |             .             |     
+|             .             |                      |              |             .             |     
+ ---------------------------                       |               ---------------------------      
+                                                   |                                                
+Light positions:                                   |               Light positions:                 
+    [0] [-25 5 -25]                                |                   [0] [-25 5 -25]              
+    [1] [ 25 5 -25]                                |                   [1] [ 25 5 -25]              
+    [2] [ 25 5  25]                                |                   [2] [ 25 5  25]              
+    [3] [-25 5  25]                                |                   [3] [-25 5  25]              
+                                                   |                                                
+Light intensity: 1                                 |               Light intensity: 1               
+                                                   |                
+Sampled plane position:                            |               Sampled plane position:      
+    [0 0 0]                                        |                   [0 0 0]                  
+                                                   |                                            
+                                                   |                                            
+********************                               |               ********************         
+RESULTS (1spp):                                    |               RESULTS (1spp):              
+********************                               |               ********************         
+Sample point (b)                                   |               Sample point (a)             
+Sampling pixel                                     |               Sampling pixel                   
+        [155 256]                                  |                       [256 128]                        
+----------------                                   |               ----------------                         
+    Surface point:                                 |               Surface point:               
+        [-25.125000 0.000000 0.125000]             |                       [0.06257725 24.874496 0]               
+    Light probabilities:                           |                   Light probabilities:
+        [0] 0.490355                               |                       [0] 0.4926874
+        [1] 0.004894                               |                       [1] 0.0049349214                   
+        [2] 0.004874                               |                       [2] 0.0049250834                 
+        [3] 0.499876                               |                       [3] 0.49745256             
+    Chosen light:                                  |                   Chosen light:                    
+        [3]                                        |                       [3]                          
+Sample point (a)                                   |               Sample point (b)            
+Sampling pixel                                     |               Sampling pixel                   
+        [256 155]                                  |                       [128 256]
+----------------                                   |               ----------------             
+    Surface point:                                 |                   Surface point:         
+        [0.125000 0.000000 -25.125000]            |                       [-24.992783 -0.14815617 0]        
+    Light probabilities:                           |                   Light probabilities:                       
+        [0] 0.412193                               |                       [0] 0.41751176              
+        [1] 0.417319                               |                       [1] 0.08539419              
+        [2] 0.085120                               |                       [2] 0.41141164              
+        [3] 0.085369                               |                       [3] 0.085682325              
+    Chosen light:                                  |                   Chosen light:                    
+        [3]                                        |                       [0]                          
+Sample point (c)                                   |               Sample point (c)             
+Sampling pixel                                     |               Sampling pixel                   
+        [256 256]                                  |                       [256 256]                    
+----------------                                   |               ----------------                     
+    Surface point:                                 |                   Surface point:                   
+        [0.125000 0.000000 0.125000]               |                       [0.1408844 0.09086609 0] 
+    Light probabilities:                           |                   Light probabilities:             
+        [0] 0.246389                               |                       [0] 0.24688587
+        [1] 0.251160                               |                       [1] 0.24961947
+        [2] 0.253647                               |                       [2] 0.2503517
+        [3] 0.248804                               |                       [3] 0.25314292
+    Chosen light:                                  |                   Chosen light:                    
+        [0]                                        |                       [2]                          
+Sample point (*)                                   |               Sample point (*)              
+Sampling pixel                                     |               Sampling pixel                   
+        [166 254]                                  |                       [254 166]                   
+----------------                                   |               ----------------                     
+    Surface point:                                 |                   Surface point:                   
+        [-22.375000 0.000000 -0.375000]            |                       [-0.30699444 17.609127 0]        
+    Light probabilities:                           |                   Light probabilities:                       
+        [0] 0.507112                               |                       [0] 0.020885654      
+        [1] 0.007004                               |                       [1] 0.020627238      
+        [2] 0.006914                               |                       [2] 0.48968256      
+        [3] 0.478971                               |                       [3] 0.46880448      
+    Chosen light:                                  |                   Chosen light:                              
+        [3]                                        |                       [2]                  
+   
+```
 
 ### Currently working on:
 
