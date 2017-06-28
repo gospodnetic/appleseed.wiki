@@ -346,6 +346,7 @@ Sample point (*)
 
 ### Currently working on:
 
+* Figuring out a way to recreate the scene test and output the probabilities at similar points of the scene
 * Comparing psychopath light tree creation to appleseed's
 * Finding the source of the artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
