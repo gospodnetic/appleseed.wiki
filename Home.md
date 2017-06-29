@@ -480,7 +480,17 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 </tr>
 </table>
 
+* Figured it is not really all 400 lights visible in the scene
+* Fixed the light generator python script to position lights so that all of them are visible in the scene
+* Switched the test scene to use only basic point lights
+
+
 ### Currently working on:
 
+* code cleanup
+    - remove `update_level()`
+    - remove `output_probability()`
+    - remove `distance_based_cdf()` sampling
+    - proper light indexing
+    - see that the code abides to the Appleseed's coding practice
 * adding projected solid angle light evaluation
-* proper light indexing
