@@ -443,9 +443,27 @@ Sampling pixel                                     |               Sampling pixe
    
 ```
 
+* Compared test scenes between appleseed and pyschopath
+
+<table>
+<tr>
+    <th colspan = "2">Comparison of the 4-light test scene rendering between Appleseed and Psychopath</th>
+</tr>
+<tr>
+    <td colspan = "2">node probabilities are always 0.5, rendered at 64spp</td>
+</tr>
+<tr>
+    <td align="center">Appleseed</td>
+    <td align="center">Psychopath</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/bNRGLjT.png"></td>
+    <td><img src="http://i.imgur.com/KtooL2y.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 
-* Figuring out a way to recreate the scene test and output the probabilities at similar points of the scene
 * Comparing psychopath light tree creation to appleseed's
 * Finding the source of the artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
