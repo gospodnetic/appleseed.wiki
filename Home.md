@@ -464,7 +464,9 @@ Sampling pixel                                     |               Sampling pixe
 </table>
 
 ### The Bug is found!
-The truth is - there wasn't actually a bug to begin with... not that big one we were looking for, at least. But several good things did come out of this 2-week long hunt. We found several smaller bugs along the way, we tested distance based CDF sampling and I was learning as much as I can about everything in hope I will get that "A-HA!" moment. :)
+The truth is - there wasn't actually a bug to begin with... not that big one we were looking for, at least. But several good things did come out of this 2-week long hunt. We found several smaller bugs along the way, we tested distance based CDF sampling and I was learning as much as I can about everything in hope I will get that "A-HA!" moment. :) 
+
+Every day Franz, Nathan and Esteban were here to help, provide me with some new insights and have a go at finding possible source. With every day it felt closer...but not that much that the feeling was "I'm gonna get you tomorrow!". But we did it!
 
 So, where was the actual problem? It was in the test scene itself, the lights we used were 3ds Max Omni lights and not plain point lights. The light's all had the parameter `decay_exponent` set to 0 and that was what was causing us all the trouble :)
 
