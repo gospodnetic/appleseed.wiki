@@ -483,12 +483,13 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 * Figured it is not really all 400 lights visible in the scene
 * Fixed the light generator python script to position lights so that all of them are visible in the scene
 * Switched the test scene to use only basic point lights
+
 <table>
 <tr>
     <th colspan="3">LightTree to original CDF and Psychopath light sampling comparison</th>
 </tr>
 <tr>
-    <td colspan="3">4 colored point lights</td>
+    <td colspan="3" align="center">4 colored point lights</td>
 </tr>
 <tr>
     <td align="center"></td>
@@ -511,7 +512,7 @@ While trying to figure out what goes terribly wrong and where exactly we thought
     <td align="center"><img src="http://i.imgur.com/aveWhLw.png"></td>
 </tr>
 <tr>
-    <td colspan="3">20x20 white point lights</td>
+    <td colspan="3" align="center">20x20 white point lights</td>
 </tr>
 <tr>
     <td align="center"></td>
@@ -525,8 +526,8 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 </tr>
 <tr>
     <td align="center">`CDF`</td>
-    <td align="center"><img src=""></td>
-    <td align="center"><img src=""></td>
+    <td align="center"><img src="http://i.imgur.com/Ls0p1nw.png"></td>
+    <td align="center"><img src="http://i.imgur.com/3wY8Un0.png"></td>
 </tr>
 <tr>
     <td align="center">`Psychopath`</td>
@@ -541,9 +542,20 @@ While trying to figure out what goes terribly wrong and where exactly we thought
     <th align="center" colspan="3">5sec converging</td>
 </tr>
 <tr>
+    <td align="center">LightTree</td>
+    <td align="center">CDF</td>
+</tr>
+<tr>
     <td align="center"><img src="http://i.imgur.com/vjvK4i1.png"></td>
     <td align="center"><img src="http://i.imgur.com/LHwEDd8.png"></td>
+</tr>
+<tr>
+    <td align="center">LightTree</td>
+    <td align="center">CDF</td>
+</tr>
+<tr>
     <td align="center"><img src="http://i.imgur.com/2hN8dft.png"></td>
+    <td align="center"><img src="http://i.imgur.com/TC85gta.png"></td>
 </tr>
 </table>
 
