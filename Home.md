@@ -343,6 +343,7 @@ Sample point (*)
 </table>
 
 * Built Psychopath
+* Modified Psychopath code to calculate node probabilities based on square distance
 * Created output of probabilities in psychopath rust
 * Compared appleseed to psychopath probability values at the same points of the scene
 
@@ -450,7 +451,7 @@ Sampling pixel                                     |               Sampling pixe
     <th colspan = "2">Comparison of the 4-light test scene rendering between Appleseed and Psychopath</th>
 </tr>
 <tr>
-    <td colspan = "2">node probabilities are always 0.5, rendered at 64spp</td>
+    <td colspan = "2" align="center">Node probabilities are always 0.5, rendered at 64spp</td>
 </tr>
 <tr>
     <td align="center">Appleseed</td>
