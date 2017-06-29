@@ -485,7 +485,7 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 * Switched the test scene to use only basic point lights
 <table>
 <tr>
-    <th>LightTree to original CDF and Psychopath light sampling comparison</th>
+    <th colspan="4">LightTree to original CDF and Psychopath light sampling comparison</th>
 </tr>
 <tr>
     <td colspan="4">4 colored point lights</td>
