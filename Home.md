@@ -567,6 +567,9 @@ While trying to figure out what goes terribly wrong and where exactly we thought
     - remove `update_level()`
     - remove `output_probability()`
     - remove `distance_based_cdf()` sampling
+    - move probability calculation from the `LightTree_Node` to the `LightTree` itself
+    - remove unused function args (e.g. emmiting triangles and bbox radius)
+    - remove emmiting triangles storing in the `LightTree` for now
     - proper light indexing
     - see that the code abides to the Appleseed's coding practice
 * adding projected solid angle light evaluation
