@@ -463,9 +463,24 @@ Sampling pixel                                     |               Sampling pixe
 </tr>
 </table>
 
+### The Bug is found!
+The truth is - there wasn't actually a bug to begin with... not that big one we were looking for, at least. But several good things did come out of this 2-week long hunt. We found several smaller bugs along the way, we tested distance based CDF sampling and I was learning as much as I can about everything in hope I will get that "A-HA!" moment. :)
+
+So, where was the actual problem? It was in the test scene itself, the lights we used were 3ds Max Omni lights and not plain point lights. The light's all had the parameter `decay_exponent` set to 0 and that was what was causing us all the trouble :)
+
+Here are the steps and results:
+
+While trying to figure out what goes terribly wrong and where exactly we thought we would compare points in the image appears to the LightTree structure.
+<table>
+<tr>
+    <th>`LightTree` structure overlay over the the image</th>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/l7G0RYO.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 
-* Comparing psychopath light tree creation to appleseed's
-* Finding the source of the artifacts appearing on the images rendered using LightTree
 * adding projected solid angle light evaluation
 * proper light indexing
