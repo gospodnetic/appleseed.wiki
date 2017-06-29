@@ -483,7 +483,65 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 * Figured it is not really all 400 lights visible in the scene
 * Fixed the light generator python script to position lights so that all of them are visible in the scene
 * Switched the test scene to use only basic point lights
-
+<table>
+<tr>
+    <th>LightTree to original CDF and Psychopath light sampling comparison</th>
+</tr>
+<tr>
+    <td colspan="4">4 colored point lights</td>
+</tr>
+<tr>
+    <td align="center"></td>
+    <td align="center">1spp</td>
+    <td align="center">10spp</td>
+    <td align="center">5sec converging</td>
+</tr>
+<tr>
+    <td align="center">`LightTree`</td>
+    <td align="center"><img src="http://i.imgur.com/5gPMqVr.png"></td>
+    <td align="center"><img src="http://i.imgur.com/tNDRMUg.png"></td>
+    <td align="center"><img src="http://i.imgur.com/vjvK4i1.png"></td>
+</tr>
+<tr>
+    <td align="center">`CDF`</td>
+    <td align="center"><img src="http://i.imgur.com/o3hooi6.png"></td>
+    <td align="center"><img src="http://i.imgur.com/IlnhKlD.png"></td>
+    <td align="center"><img src="http://i.imgur.com/LHwEDd8.png"></td>
+</tr>
+<tr>
+    <td align="center">`Psychopath`</td>
+    <td align="center"><img src="http://i.imgur.com/4K9X51c.png"></td>
+    <td align="center"><img src="http://i.imgur.com/aveWhLw.png"></td>
+    <td align="center"></td>
+</tr>
+<tr>
+    <td colspan="4">20x20 white point lights</td>
+</tr>
+<tr>
+    <td align="center"></td>
+    <td align="center">1spp</td>
+    <td align="center">10spp</td>
+    <td align="center">5sec converging</td>
+</tr>
+<tr>
+    <td align="center">`LightTree`</td>
+    <td align="center"><img src="http://i.imgur.com/BVDEVor.png"></td>
+    <td align="center"><img src="http://i.imgur.com/J6w7vU1.png"></td>
+    <td align="center"><img src="http://i.imgur.com/2hN8dft.png"></td>
+</tr>
+<tr>
+    <td align="center">`CDF`</td>
+    <td align="center"><img src=""></td>
+    <td align="center"><img src=""></td>
+    <td align="center"><img src=""></td>
+</tr>
+<tr>
+    <td align="center">`Psychopath`</td>
+    <td align="center"><img src="http://i.imgur.com/DSGM9Q6.png"></td>
+    <td align="center"><img src="http://i.imgur.com/Mruy4fY.png"></td>
+    <td align="center"></td>
+</tr>
+</table>
 
 ### Currently working on:
 
