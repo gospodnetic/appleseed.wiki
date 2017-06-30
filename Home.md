@@ -567,12 +567,14 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 * move probability calculation from the `LightTree_Node` to the `LightTree` itself
 * extract var preparation for probability calculation from the `sample()` function to the `child_node_probabilities()` thus making `sample()` more readable
 * extract computation of single node probability into separate function (this function will be changed now on when we want to change the way probability is calculated)
+* remove `output_probability()`
+* add `draw_tree_structure()` to be used if one want the structure to be outputted as a Vpython file
+    - `separate_layers` flag for output control (should every layer be in its separate .py file or not)
 
 ### Currently working on:
 
 * code cleanup
     - remove `update_level()`
-    - remove `output_probability()`
     - remove unused function args (e.g. emmiting triangles and bbox radius)
     - remove emmiting triangles from storing in the `LightTree` for now
     - proper light indexing
