@@ -579,4 +579,8 @@ While trying to figure out what goes terribly wrong and where exactly we thought
     - remove `update_level()`
     - proper light indexing
     - see that the code abides to the Appleseed's coding practice
+* Extend `LightSampler` NPL handling
+    - add `LightTreeCompliant` flag to `Light` class
+    - split found NPL lights according to the `LightTreeCompliant` flag
+        - rest of the lights should be sampled as they were before
 * adding projected solid angle light evaluation
