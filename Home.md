@@ -563,10 +563,10 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 
 ### Code Cleanup
 
-    - remove `distance_based_cdf()` sampling
-    - move probability calculation from the `LightTree_Node` to the `LightTree` itself
-    - extract var preparation for probability calculation from the `sample()` function to the `child_node_probabilities()` thus making `sample()` more readable
-    - extract computation of single node probability into separate function (this function will be changed now on when we want to change the way probability is calculated)
+    * remove `distance_based_cdf()` sampling
+    * move probability calculation from the `LightTree_Node` to the `LightTree` itself
+    * extract var preparation for probability calculation from the `sample()` function to the `child_node_probabilities()` thus making `sample()` more readable
+    * extract computation of single node probability into separate function (this function will be changed now on when we want to change the way probability is calculated)
 
 ### Currently working on:
 
