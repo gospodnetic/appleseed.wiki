@@ -572,12 +572,12 @@ While trying to figure out what goes terribly wrong and where exactly we thought
     - `separate_layers` flag for output control (should every layer be in its separate .py file or not)
 * Take only NPL as `LightTree::build()` arguments
     - stop emmiting triangles being stored in the `LightTree` for now
+* Return the real index of the light within the `m_non_physical_light_sources` vector. Up until now it was actually returning the index of the light within the `m_light_sources` vector of the `LightTree` which corresponded because there were no other lights
 
 ### Currently working on:
 
 * code cleanup
     - remove `update_level()`
-    - proper light indexing
     - see that the code abides to the Appleseed's coding practice
 * Extend `LightSampler` NPL handling
     - add `LightTreeCompliant` flag to `Light` class
