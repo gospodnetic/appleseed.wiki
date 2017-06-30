@@ -577,7 +577,6 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 
 * code cleanup
     - remove `update_level()`
-    - remove unused function args (e.g. emmiting triangles and bbox radius)
     - proper light indexing
     - see that the code abides to the Appleseed's coding practice
 * adding projected solid angle light evaluation
