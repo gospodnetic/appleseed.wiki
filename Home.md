@@ -570,14 +570,14 @@ While trying to figure out what goes terribly wrong and where exactly we thought
 * remove `output_probability()`
 * add `draw_tree_structure()` to be used if one want the structure to be outputted as a Vpython file
     - `separate_layers` flag for output control (should every layer be in its separate .py file or not)
+* Take only NPL as `LightTree::build()` arguments
+    - stop emmiting triangles being stored in the `LightTree` for now
 
 ### Currently working on:
 
 * code cleanup
     - remove `update_level()`
     - remove unused function args (e.g. emmiting triangles and bbox radius)
-    - remove emmiting triangles from storing in the `LightTree` for now
     - proper light indexing
     - see that the code abides to the Appleseed's coding practice
-    - output the LightTree node structure to vpython file - make separate function
 * adding projected solid angle light evaluation
