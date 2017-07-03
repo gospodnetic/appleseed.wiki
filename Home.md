@@ -40,6 +40,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 ### Currently working on:
 
+* Create separate vector containing LightTree compatible lights within the LightSampler and use it
+* Switch back to the `compute_outgoing_radiance_light_sampling_low_variance()`
 * code cleanup
     - see that the code abides to the Appleseed's coding practice
 
