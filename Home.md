@@ -15,10 +15,28 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 6. [June 26<sup>th</sup> – June 30<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-26th---June-30th)
 -------------------------------------------------------
 
+### Last Week Code Cleanup
+
+* remove `distance_based_cdf()` sampling
+* move probability calculation from the `LightTree_Node` to the `LightTree` itself
+* extract var preparation for probability calculation from the `sample()` function to the `child_node_probabilities()` thus making `sample()` more readable
+* extract computation of single node probability into separate function (this function will be changed now on when we want to change the way probability is calculated)
+* remove `output_probability()`
+* add `draw_tree_structure()` to be used if one want the structure to be outputted as a Vpython file
+    - `separate_layers` flag for output control (should every layer be in its separate .py file or not)
+* Take only NPL as `LightTree::build()` arguments
+    - stop emmiting triangles being stored in the `LightTree` for now
+* Return the real index of the light within the `m_non_physical_light_sources` vector. Up until now it was actually returning the index of the light within the `m_light_sources` vector of the `LightTree` which corresponded because there were no other lights
+
+-----
+
+### Code Cleanup continued...
+
+* Merged `update_level()` and `update_luminance()` into one recursive function which will take care of all node updating
+
 ### Currently working on:
 
 * code cleanup
-    - remove `update_level()`
     - see that the code abides to the Appleseed's coding practice
 * Extend `LightSampler` NPL handling
     - add `LightTreeCompliant` flag to `Light` class
