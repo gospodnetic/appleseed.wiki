@@ -39,7 +39,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * code cleanup
     - see that the code abides to the Appleseed's coding practice
 * Extend `LightSampler` NPL handling
-    - add `LightTreeCompliant` flag to `Light` class
+    - add `LightTreeCompatible` flag to `Light` class
     - split found NPL lights according to the `LightTreeCompatible` flag
         - rest of the lights should be sampled as they were before
 * adding projected solid angle light evaluation
