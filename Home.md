@@ -33,13 +33,14 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 ### Code Cleanup continued...
 
 * Merged `update_level()` and `update_luminance()` into one recursive function which will take care of all node updating
+* Extend `LightSampler` NPL handling
+    - split found NPL lights according to the light tree compatibility
+    - give 0.5 chance to use LightTree opposed to old sampling way. Choose at random
+    - rest of the lights are sampled as they were before
 
 ### Currently working on:
 
 * code cleanup
     - see that the code abides to the Appleseed's coding practice
-* Extend `LightSampler` NPL handling
-    - add `LightTreeCompatible` flag to `Light` class
-    - split found NPL lights according to the `LightTreeCompatible` flag
-        - rest of the lights should be sampled as they were before
+
 * adding projected solid angle light evaluation
