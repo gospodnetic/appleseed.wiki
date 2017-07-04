@@ -44,7 +44,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 <table>
 <tr>
-    <th align="center" colspan="2">CDF to LightTree comparison</th>
+    <th align="center" colspan="3">CDF to LightTree comparison</th>
 </tr>
 <tr>
     <td></td>
