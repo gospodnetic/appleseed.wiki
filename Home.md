@@ -61,8 +61,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 <tr>
     <td>Rendering time</td>
-    <td>2.8s</td>
-    <td>29.5s</td>
+    <td align="center">2.8s</td>
+    <td align="center">29.5s</td>
 </tr>
 <tr>
     <td>LightTree</td>
@@ -71,8 +71,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 <tr>
     <td>Rendering time</td>
-    <td>0.099s</td>
-    <td>0.755s</td>
+    <td align="center">0.099s</td>
+    <td align="center">0.755s</td>
 </tr>
 <tr>
     <td>CDF</td>
@@ -81,8 +81,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 <tr>
     <td>Rendering time</td>
-    <td>0.08s</td>
-    <td>0.667s</td>
+    <td align="center">0.08s</td>
+    <td align="center">0.667s</td>
 </tr>
 </table>
 
