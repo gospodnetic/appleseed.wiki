@@ -40,14 +40,12 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * Create a new function within the LightSampler which will effectively just call the `LightTree::sample()` and assign the correct light from the new m_light_tree_lights() vector
 * Make this either-or interval in `LightTree::sample()` called by the `compute_outgoing_radiance_light_sampling()` to be split in three parts, not two and call the `new sample_light_tree_lights()` as the third option
     - shift probabilities
+* Expand the `compute_outgoing_radiance_light_sampling_low_variance()` by adding the third contribution from the LightTree lights
 
 * Currently the new m_light_tree_lights() vector is also a NonPhysicalLightVector but the plan would be that it changes into LightSource* vector which is also used by the LightTree and then I can just have the reference there
 
 ### Currently working on:
 
-* Expand the `compute_outgoing_radiance_light_sampling_low_variance()` by adding the third contribution from the LightTree lights
-* Create separate vector containing LightTree compatible lights within the LightSampler and use it
-* Switch back to the `compute_outgoing_radiance_light_sampling_low_variance()`
 * code cleanup
     - see that the code abides to the Appleseed's coding practice
 
