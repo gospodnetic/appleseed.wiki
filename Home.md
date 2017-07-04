@@ -42,6 +42,32 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     - shift probabilities
 * Expand the `compute_outgoing_radiance_light_sampling_low_variance()` by adding the third contribution from the LightTree lights
 
+<table>
+<tr>
+    <th align="center" colspan="2">CDF to LightTree comparison</th>
+</tr>
+<tr>
+    <td></td>
+    <td align="center">1spp</td>
+    <td align="center">10spp</td>
+</tr>
+<tr>
+    <td>low_var CDF</td>
+    <td><img src="http://i.imgur.com/gnBey1Y.png"></td>
+    <td><img src="http://i.imgur.com/jls8dca.png"></td>
+</tr>
+<tr>
+    <td>LightTree</td>
+    <td><img src="">http://i.imgur.com/o9Rw3y7.png</td>
+    <td><img src="http://i.imgur.com/OfEar0B.png"></td>
+</tr>
+<tr>
+    <td>CDF</td>
+    <td><img src="http://i.imgur.com/MFfPw81.png"></td>
+    <td><img src="">http://i.imgur.com/DE7oA8Z.png</td>
+</tr>
+</table>
+
 * Currently the new m_light_tree_lights() vector is also a NonPhysicalLightVector but the plan would be that it changes into LightSource* vector which is also used by the LightTree and then I can just have the reference there
 
 ### Currently working on:
