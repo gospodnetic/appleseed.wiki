@@ -60,14 +60,29 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     <td><img src="http://i.imgur.com/jls8dca.png"></td>
 </tr>
 <tr>
+    <td>Rendering time</td>
+    <td>2.8s</td>
+    <td>29.5s</td>
+</tr>
+<tr>
     <td>LightTree</td>
     <td><img src="http://i.imgur.com/o9Rw3y7.png"></td>
     <td><img src="http://i.imgur.com/OfEar0B.png"></td>
 </tr>
 <tr>
+    <td>Rendering time</td>
+    <td>0.099s</td>
+    <td>0.755s</td>
+</tr>
+<tr>
     <td>CDF</td>
     <td><img src="http://i.imgur.com/MFfPw81.png"></td>
     <td><img src="http://i.imgur.com/DE7oA8Z.png"></td>
+</tr>
+<tr>
+    <td>Rendering time</td>
+    <td>0.08s</td>
+    <td>0.667s</td>
 </tr>
 </table>
 
