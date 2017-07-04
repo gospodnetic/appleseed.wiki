@@ -58,13 +58,13 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 <tr>
     <td>LightTree</td>
-    <td><img src="">http://i.imgur.com/o9Rw3y7.png</td>
+    <td><img src="http://i.imgur.com/o9Rw3y7.png"></td>
     <td><img src="http://i.imgur.com/OfEar0B.png"></td>
 </tr>
 <tr>
     <td>CDF</td>
     <td><img src="http://i.imgur.com/MFfPw81.png"></td>
-    <td><img src="">http://i.imgur.com/DE7oA8Z.png</td>
+    <td><img src="http://i.imgur.com/DE7oA8Z.png"></td>
 </tr>
 </table>
 
