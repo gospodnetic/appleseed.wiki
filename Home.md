@@ -91,6 +91,8 @@ The table above shows the comparison of the scene containing 400 point lights re
 * **LightTree** - For each point of the scene the contributing light is chosen using light tree
 * **CDF** - For each point of the scene the contributing light is chosen at random
 
+The light tree is adjusted to work both with `compute_outgoing_radiance_light_sampling_low_variance()` and `compute_outgoing_radiance_light_sampling()`
+
 ### Currently working on:
 
 * code cleanup
