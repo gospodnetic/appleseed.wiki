@@ -30,7 +30,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 -----
 
-### Code Cleanup continued...
+### Code Cleanup Continued...
 
 * Merged `update_level()` and `update_luminance()` into one recursive function which will take care of all node updating
 * Extend `LightSampler` NPL handling
