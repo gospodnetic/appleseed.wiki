@@ -93,6 +93,11 @@ The table above shows the comparison of the scene containing 400 point lights re
 
 The light tree is adjusted to work both with `compute_outgoing_radiance_light_sampling_low_variance()` and `compute_outgoing_radiance_light_sampling()`
 
+* Opened a PR
+* Passed 3 rounds of code review with dictoon
+* Re-introduced `SamplePoint` member variable to `DirectLightingIntegrator`
+* Successfully merged the first major `LightTree` PR, yaaay :)
+
 ### Currently working on:
 
 * code cleanup
