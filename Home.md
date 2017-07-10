@@ -55,6 +55,6 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 ### Currently working on:
 
-* Appleseed many light sampling promo scene creation
-
+* make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
+* Add emitting light triangles to the `LightTree`
 * adding projected solid angle light evaluation
