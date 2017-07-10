@@ -19,10 +19,42 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 * Fixed minor radiance bug found by dictoon over the weekend ([#1515](https://github.com/appleseedhq/appleseed/issues/1515))
 * Locale hack PR ([#1435](https://github.com/appleseedhq/appleseed/issues/1435))
+* Generated 1000x1000 light scene
+* Generated Appleseed logo image based 100x100 light scene
+* Compared CDF2LT on the Appleseed light scene
+
+<table>
+<tr>
+    <th colspan="3">CDF to LightTree comparison</td>
+</tr>
+<tr>
+    <td align="center" colspan="3">1spp</td>
+</tr>
+<tr>
+    <td valign="top">CDF</td>
+    <td><img src="http://i.imgur.com/cErJs2W.png"></td>
+    <td valign="bottom">LightTree</td>
+</tr>
+<tr>
+    <td align="center" colspan="3">25spp</td>
+</tr>
+<tr>
+    <td valign="top">CDF</td>
+    <td><img src="http://i.imgur.com/Ene2GFy.png"></td>
+    <td valign="bottom">LightTree</td>
+</tr>
+<tr>
+    <td align="center" colspan="3">2min converging</td>
+</tr>
+<tr>
+    <td valign="top">CDF</td>
+    <td><img src="">http://i.imgur.com/L7TPlKz.png</td>
+    <td valign="bottom">LightTree</td>
+</tr>
+</table>
 
 ### Currently working on:
 
-* generating 1000x1000 light scene
 * Appleseed many light sampling promo scene creation
 
 * adding projected solid angle light evaluation
