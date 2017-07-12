@@ -104,6 +104,47 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 * Handle emitting triangles for `low_variance` sampling
 
+<table>
+<col width=33.3%>
+<col width=33.3%>
+<col width=33.3%>
+<tr>
+    <th align="center" colspan="3">CDF to LightTree comparison</th>
+</tr>
+<tr>
+    <td align="center" colspan="3">Mixed NPL EMT scene</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
+    <td align="center">CDF (low variance)</td>
+</tr>
+<tr>
+    <td align="center" colspan="3">1spp</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/e35JlqU.png"></td>
+    <td align="center"><img src="http://i.imgur.com/9Qpe3dt.png"></td>
+    <td align="center"><img src="http://i.imgur.com/7tv5zWY.png"></td>
+</tr>
+<tr>
+    <td align="center" colspan="3">10spp</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/JlkGRSk.png"></td>
+    <td align="center"><img src="http://i.imgur.com/E0nyOn0.png"></td>
+    <td align="center"><img src="http://i.imgur.com/iKCp6lp.png"></td>
+</tr>
+<tr>
+    <td align="center" colspan="3">converging 15s</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/vrHywg1.png"></td>
+    <td align="center"><img src="http://i.imgur.com/5zQwgXV.png"></td>
+    <td align="center"><img src="http://i.imgur.com/CZTHULQ.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 
 * Create mixed NPL and EMT test scene
