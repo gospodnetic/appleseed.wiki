@@ -84,20 +84,20 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/IlC9bHZ.png"></td>
+    <td><img src="http://i.imgur.com/wZ0KPVI.png"></td>
     <td><img src="http://i.imgur.com/3VVWuEN.png"></td>
 </tr>
 <tr>
     <td align="center" colspan="2">10spp</td>
 <tr>
-    <td><img src="http://i.imgur.com/GqOCdJL.png"></td>
+    <td><img src="http://i.imgur.com/UJNK6Lu.png"></td>
     <td><img src="http://i.imgur.com/ve0tvF0.png"></td>
 </tr>
 <tr>
     <td align="center" colspan="2">1min converging</td>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/TlvbMzl.png"></td>
+    <td><img src="http://i.imgur.com/Vtosduz.png"></td>
     <td><img src="http://i.imgur.com/SsE6Ox1.png"></td>
 </tr>
 </table>
