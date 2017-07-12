@@ -102,8 +102,10 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+* Handle emitting trinagles for `low_variance` sampling
+
 ### Currently working on:
 
-* Handle emitting trinagles for `low_var` sampling
+* Create mixed NPL and EMT test scene
 * make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
 * adding projected solid angle light evaluation
