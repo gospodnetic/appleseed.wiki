@@ -84,7 +84,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/7Hw2XJ8.png"></td>
+    <td><img src="http://i.imgur.com/wvjYmhN.png"></td>
     <td><img src="http://i.imgur.com/vL51Ngd.png"></td>
 </tr>
 <tr>
