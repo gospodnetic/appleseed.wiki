@@ -67,6 +67,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * Compared CDF to LT for pure EMT scene
 
 <table>
+<col width=50%>
+<col width=50%>
 <tr>
     <th align="center" colspan="2">CDF to LightTree comparison</td>
 </tr>
