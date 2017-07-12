@@ -53,8 +53,20 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+<table>
+<tr>
+    <td>Some artifacts are still apearing on the NPL test scene. It seems to me that they are following the tree structure. I still suspect the problem is when the sampling pixel is very close to a center of higher level bboxes (approx first three layers). When it is around center, that bbox gets extremely high probability thus giving the other bbox virtually no chance to be selected.</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/VRMmN5s.png"></td>
+</tr>
+</table>
+
+* Added emitting light triangles to the `LightTree` and handle for non `low_var` sampling
+
 ### Currently working on:
 
+* create emitting triangle test scene
+* Handle emitting trinagles for `low_var` sampling
 * make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
-* Add emitting light triangles to the `LightTree`
 * adding projected solid angle light evaluation
