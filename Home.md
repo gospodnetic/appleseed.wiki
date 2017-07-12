@@ -62,11 +62,46 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
-* Added emitting light triangles to the `LightTree` and handle for non `low_var` sampling
+* Added emitting light triangles (EMT) to the `LightTree` and handle for non `low_var` sampling
+* Created EMT python generator
+* Compared CDF to LT for pure EMT scene
+
+<table>
+<tr>
+    <th align="center" colspan="2">CDF to LightTree comparison</td>
+</tr>
+<tr>
+    <td align="center" colspan="2">Emitting triangle scene</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
+</tr>
+<tr>
+    <td align="center" colspan="2">1spp</td>
+</tr>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/IlC9bHZ.png"></td>
+    <td><img src="http://i.imgur.com/3VVWuEN.png"></td>
+</tr>
+<tr>
+    <td align="center" colspan="2">10spp</td>
+<tr>
+    <td><img src="http://i.imgur.com/GqOCdJL.png"></td>
+    <td><img src="http://i.imgur.com/ve0tvF0.png"></td>
+</tr>
+<tr>
+    <td align="center" colspan="2">1min converging</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/TlvbMzl.png"></td>
+    <td><img src="http://i.imgur.com/SsE6Ox1.png"></td>
+</tr>
+</table>
 
 ### Currently working on:
 
-* create emitting triangle test scene
 * Handle emitting trinagles for `low_var` sampling
 * make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
 * adding projected solid angle light evaluation
