@@ -55,10 +55,10 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 <table>
 <tr>
-    <td>Some artifacts are still apearing on the NPL test scene. It seems to me that they are following the tree structure. I still suspect the problem is when the sampling pixel is very close to a center of higher level bboxes (approx first three layers). When it is around center, that bbox gets extremely high probability thus giving the other bbox virtually no chance to be selected.</td>
+    <td>Some artifacts are still apearing on the NPL test scene. It seems to me that they are following the tree structure. I still suspect the problem is when the sampling pixel is very close to a center of higher level bboxes (approx first three layers). When it is around center, that bbox gets extremely high probability thus giving the other bbox virtually no chance to get selected.</td>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/VRMmN5s.png"></td>
+    <td align="center"><img src="http://i.imgur.com/VRMmN5s.png"></td>
 </tr>
 </table>
 
