@@ -102,7 +102,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
-* Handle emitting trinagles for `low_variance` sampling
+* Handle emitting triangles for `low_variance` sampling
 
 ### Currently working on:
 
