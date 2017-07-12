@@ -73,7 +73,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     <th align="center" colspan="2">CDF to LightTree comparison</td>
 </tr>
 <tr>
-    <td align="center" colspan="2">**Note that the CDF here uses LightTree for NPL sampling, that is to be changed and updated for comparison!**</td>
+    <td align="center" colspan="2"><b>Note that the CDF here uses LightTree for NPL sampling, that is to be changed and updated for comparison!</b></td>
 </tr>
 <tr>
     <td align="center" colspan="2">Emitting triangle scene</td>
