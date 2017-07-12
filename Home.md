@@ -150,6 +150,5 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 ### Currently working on:
 
-* Create mixed NPL and EMT test scene
 * make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
 * adding projected solid angle light evaluation
