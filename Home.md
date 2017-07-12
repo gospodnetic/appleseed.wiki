@@ -98,7 +98,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 <tr>
     <td><img src="http://i.imgur.com/Vtosduz.png"></td>
-    <td><img src="http://i.imgur.com/xm5nuZW.png"></td>
+    <td><img src="http://i.imgur.com/ILoB8t0.png"></td>
 </tr>
 </table>
 
@@ -115,7 +115,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     <td align="center" colspan="3">Mixed NPL EMT scene</td>
 </tr>
 <tr>
-    <td align="center" colspan="2"><b>Note that the CDF here uses LightTree for NPL sampling, that is to be changed and updated for comparison!</b></td>
+    <td align="center" colspan="3"><b>Note that the CDF here uses LightTree for NPL sampling, that is to be changed and updated for comparison!
+This whole table needs an update :)</b></td>
 </tr>
 <tr>
     <td align="center">CDF</td>
