@@ -86,8 +86,32 @@
 
 * Nathan recreated the 100x100 point lights scene and discovered that the BVH tree structure causes the artifacts to appear in Psychopath as well
 
-* Handle emitting triangles for `low_variance` sampling
+<table>
+<tr>
+    <td>16 spp, inverse square distance from the center of nodes for importance estimate</td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_point.png"></td>
+</tr>
+<tr>
+    <td>16 spp, projected solid angle for importance estimate</td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_sphere.png"></td>
+</tr>
+<tr>
+    <td>16spp, projected solid angle for importance estimate, accounting for lambertian BSDF on the plane</td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_sphere.png"></td>
+</tr>
+<tr>
+    <td>16spp, projected solid angle, lambertian BSDF, 32arity tree</td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_sphere_lambert_32_arity.png"></td>
+</tr>
+</table>
 
+* Tried to fix the problem with light sampling for points close to BVH centers
+  - idea: If a probability of a node exceeds 0.95, assign a random probability to that node and calculate the probability of the other node based on it.
+  - spoiler alert: it doesn't work, but the pattern looks funny :)
+![](http://i.imgur.com/TxM72DY.png)
+
+* Handle emitting triangles for `low_variance` sampling
+  - the triangles are stored within the tree but the EMT sampling needs to be adjusted
 * Emitting triangles can not be handled currently as the design assumes static triangle probability assignment during the triangle collection phase
 * Identified bug with `SPPM`
   - currently the `LightSampler` always builds the tree and extracts light-tree compatible lights into a separate vector
