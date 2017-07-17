@@ -28,6 +28,7 @@ cannot build sppm photon map because no photon were stored by the photon tracing
 ### Currently working on:
 
 - `LightSampler` refactoring
+  - remove `LightSampler` tests / adjust them to `ForwardLightSampler` and `BackwardLightSampler`
 - light tree compatible lights (point lights and emitting triangles) -> light tree
 - other lights (spot, directional, sun) -> always evaluate (no CDF)
 - add a setting to enable/disable light tree for point lights
