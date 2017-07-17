@@ -15,6 +15,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 6. [June 26<sup>th</sup> – June 30<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-26th---June-30th)
 
 7. [July 3<sup>rd</sup> – July 7<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-19th-%E2%80%93-June-23rd)
+
+8. [July 10<sup>th</sup> – July 14<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/July-10th---14th)
 -------------------------------------------------------
 
 * Split the `LightSampler` into `BackwardLightSampler` and `ForwardLightSampler`
