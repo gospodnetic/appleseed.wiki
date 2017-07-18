@@ -24,14 +24,20 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 ```
 cannot build sppm photon map because no photon were stored by the photon tracing pass.
 ```
+* Expand the `recursive_node_update()` to save the parent element index and mark the root element.
+* `evaluate_pdf` using dynamic probability calculation
+  - implemented `light_probabilitiy()` function to return the probability of the selected node
+  - expanded `BackwardLightSampler` with `m_currently_sampled_tree_node` to be used with `light_probability()` withing the `evaluate_pdf()`
+    - there might be a better way to implement this, instead of creating a member variable but it would probably require passing the index through different functions which wouldn't make much sense in those functions.
 
 ### Currently working on:
 
 - `LightSampler` refactoring
   - remove `LightSampler` tests / adjust them to `ForwardLightSampler` and `BackwardLightSampler`
+  - expand `BackwardLightSampler` to store light-tree compatible lights into `LightSourcePointerVector m_light_tree_lights` 
+  - add `get_other_light()` and `get_other_light_count()` to `BackwardLightSampler`
 - light tree compatible lights (point lights and emitting triangles) -> light tree
 - other lights (spot, directional, sun) -> always evaluate (no CDF)
 - add a setting to enable/disable light tree for point lights
 - add a setting to enable/disable light tree for emitting triangles
-* make `m_light_tree_lights` in `LightSampler` a `LightSourcePointerVector`
 * adding projected solid angle light evaluation
