@@ -24,6 +24,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 ```
 cannot build sppm photon map because no photon were stored by the photon tracing pass.
 ```
+    - Problem was the default `RT Direct Lighting` setting, where it should be `SPPM Direct Lighting`
+  - SPPM results are the same as the test ref within the test scenes
 * Expand the `recursive_node_update()` to save the parent element index and mark the root element.
 * `evaluate_pdf` using dynamic probability calculation
   - implemented `light_probabilitiy()` function to return the probability of the selected node
