@@ -33,6 +33,10 @@ cannot build sppm photon map because no photon were stored by the photon tracing
   - implemented `light_probabilitiy()` function to return the probability of the selected node
   - expanded `BackwardLightSampler` with `m_currently_sampled_tree_node` to be used with `light_probability()` withing the `evaluate_pdf()`
     - there might be a better way to implement this, instead of creating a member variable but it would probably require passing the index through different functions which wouldn't make much sense in those functions.
+* fix _first/second_ rendering bug
+  - Problem was that the light sampler is constructed before the scene is set-up. Light sampler built the tree at the construction time when all the lights are known, which is ok, but at that point material properties are still unknown. The material properties are set-up by `MasterRenderer` during `initialize_and_render_frame_sequence()`, which occurs after the LightSampler construction.
+  - Therefore I expanded the `BackwardLightSampler` with it's own `on_frame_begin()` and moved the `LightTree:build()` call there.
+  - The `on_frame_begin()` is called after the scene is set-up.
 
 ### Currently working on:
 
