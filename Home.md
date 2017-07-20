@@ -38,14 +38,10 @@ cannot build sppm photon map because no photon were stored by the photon tracing
   - Therefore I expanded the `BackwardLightSampler` with it's own `on_frame_begin()` and moved the `LightTree:build()` call there.
   - The `on_frame_begin()` is called after the scene is set-up.
 
+
 ### Currently working on:
 
-- `LightSampler` refactoring
-  - remove `LightSampler` tests / adjust them to `ForwardLightSampler` and `BackwardLightSampler`
-  - expand `BackwardLightSampler` to store light-tree compatible lights into `LightSourcePointerVector m_light_tree_lights` 
-  - add `get_other_light()` and `get_other_light_count()` to `BackwardLightSampler`
-- light tree compatible lights (point lights and emitting triangles) -> light tree
-- other lights (spot, directional, sun) -> always evaluate (no CDF)
+- Adjust the API of the `BackwardLightSampler` so that it can perform both CDF and LT sampling without `DirectLightingIntegrator` knowing about it
 - add a setting to enable/disable light tree for point lights
 - add a setting to enable/disable light tree for emitting triangles
 * adding projected solid angle light evaluation
