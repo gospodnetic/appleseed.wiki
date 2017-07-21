@@ -37,11 +37,19 @@ cannot build sppm photon map because no photon were stored by the photon tracing
   - Problem was that the light sampler is constructed before the scene is set-up. Light sampler built the tree at the construction time when all the lights are known, which is ok, but at that point material properties are still unknown. The material properties are set-up by `MasterRenderer` during `initialize_and_render_frame_sequence()`, which occurs after the LightSampler construction.
   - Therefore I expanded the `BackwardLightSampler` with it's own `on_frame_begin()` and moved the `LightTree:build()` call there.
   - The `on_frame_begin()` is called after the scene is set-up.
+* Adjusted the API of the `BackwardLightSampler` so that it can perform both CDF and LT sampling without 
+* Implemented the CDF/LT switch in Rendering Settings
 
+* est77 found a bug with OSL shaders
+  - source of the bug is use of `edf->get_uncached_max_contribution()`
+  - it can't be used with OSL shaders
+
+* dictoon found a bug in the Cornell Box scene
+  - a slight darkening can be seen around the ceiling light
+
+* dictoon noticed drastic difference in speed between the LT and the CDF, in terms that LT is slower 
 
 ### Currently working on:
 
-- Adjust the API of the `BackwardLightSampler` so that it can perform both CDF and LT sampling without `DirectLightingIntegrator` knowing about it
-- add a setting to enable/disable light tree for point lights
-- add a setting to enable/disable light tree for emitting triangles
+`DirectLightingIntegrator` knowing about it
 * adding projected solid angle light evaluation
