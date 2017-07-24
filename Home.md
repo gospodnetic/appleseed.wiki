@@ -49,7 +49,29 @@ cannot build sppm photon map because no photon were stored by the photon tracing
 
 * dictoon noticed drastic difference in speed between the LT and the CDF, in terms that LT is slower 
 
+<table>
+<tr>
+    <td>CDF</td>
+    <td>LT</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/Gg3pKB5.png"></td>
+    <td><img src="http://i.imgur.com/ZxNN65i.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/BVQzh6U.png"></td>
+    <td><img src="http://i.imgur.com/QHCKuzX.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/EjyQlbh.png"></td>
+    <td><img src="http://i.imgur.com/vzHlg3g.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/JQ4gkvJ.png"></td>
+    <td><img src="http://i.imgur.com/KSyBHj1.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 
-`DirectLightingIntegrator` knowing about it
 * adding projected solid angle light evaluation
