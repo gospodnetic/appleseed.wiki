@@ -59,6 +59,10 @@ cannot build sppm photon map because no photon were stored by the photon tracing
     <td><img src="http://i.imgur.com/EyaJ8Gw.png"></td>
 </tr>
 <tr>
+    <td><img src="http://i.imgur.com/cpzUa5e.png"></td>
+    <td><img src="http://i.imgur.com/rKBhkvO.png"></td>
+</tr>
+<tr>
     <td><img src="http://i.imgur.com/Gg3pKB5.png"></td>
     <td><img src="http://i.imgur.com/ZxNN65i.png"></td>
 </tr>
