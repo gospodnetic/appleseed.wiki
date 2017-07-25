@@ -25,8 +25,14 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 <table>
 <tr>
-    <td>CDF</td>
-    <td>LT</td>
+    <th colspan="2" align="center">Pure EMT scene, different EMT positions comparison</th>
+</tr>
+<tr>
+    <td colspan="2" align="center">Tracking the bugs causing the overall brightness difference and shadows around EMTs</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LT</td>
 </tr>
 <tr>
     <td><img src="http://i.imgur.com/6pATl0f.png"></td>
