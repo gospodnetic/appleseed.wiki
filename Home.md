@@ -60,6 +60,35 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+
+<table>
+<tr>
+    <th colspan="2" align="center">Blender generated Pure EMT scenes, different EMT positions comparison</th>
+</tr>
+<tr>
+    <td colspan="2" align="center">Tracking the bugs causing the overall brightness difference and shadows around EMTs</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">No Cast Indirect Light</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LT</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/sZtwzUy.png"></td>
+    <td><img src="http://i.imgur.com/lDSjSUy.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/Wjn8M4w.png"></td>
+    <td><img src="http://i.imgur.com/mW1P4pW.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/eDOXate.png"></td>
+    <td><img src="http://i.imgur.com/f2egvmw.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 
 * adding projected solid angle light evaluation
