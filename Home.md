@@ -76,16 +76,27 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     <td align="center">LT</td>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/sZtwzUy.png"></td>
-    <td><img src="http://i.imgur.com/lDSjSUy.png"></td>
+    <td><img src="http://i.imgur.com/G7cDud7.png"></td>
+    <td><img src="http://i.imgur.com/XaRxdOz.png"></td>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/Wjn8M4w.png"></td>
-    <td><img src="http://i.imgur.com/mW1P4pW.png"></td>
+    <td><img src="http://i.imgur.com/AWrkQIU.png"></td>
+    <td><img src="http://i.imgur.com/FfMfQbH.png"></td>
 </tr>
 <tr>
-    <td><img src="http://i.imgur.com/eDOXate.png"></td>
-    <td><img src="http://i.imgur.com/f2egvmw.png"></td>
+    <td><img src="http://i.imgur.com/F482uba.png"></td>
+    <td><img src="http://i.imgur.com/27oqPI9.png"></td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/uxvQCX7.png"></td>
+    <td><img src="http://i.imgur.com/ChF3q6c.png"></td>
+</tr>
+<tr>
+    <td colspan="2" align="center">Converging (to compare the overall brightness)</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/EdxKROn.png"></td>
+    <td><img src="http://i.imgur.com/pJATNfy.png"></td>
 </tr>
 </table>
 
