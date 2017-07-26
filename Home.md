@@ -124,8 +124,8 @@ Also, the proposed orientation based solution did seem to have a positive influe
 
 <table>
 <tr>
-    <td>CDF</td>
-    <td>LT</td>
+    <td align="center">CDF</td>
+    <td align="center">LT</td>
 </tr>
 <tr>
     <td align="center" colspan="2">Cornell Box scene</td>
