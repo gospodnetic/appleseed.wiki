@@ -145,7 +145,7 @@ Also, the proposed orientation based solution did seem to have a positive influe
     <td align="center" colspan="2">Vertically syimmetrical scene before orientation approximation</td>
 </tr>
 <tr>
-    <td align="2" colspan="2"><img src="http://i.imgur.com/F1n7MlY.png"></td>
+    <td align="center" colspan="2"><img src="http://i.imgur.com/F1n7MlY.png"></td>
 </tr>
 </table>
 
