@@ -27,7 +27,7 @@ Last week was all about finding the bug in the light tree. Now that it is fixed 
 
 ### Currently working on:
 
-* factorize the code that collects lights & emitting triangles
+* Build `LightSamplerBase` class to factorize the overlapping code between the `BackwardLightSampler` and `ForwardLightSampler`
 * adding projected solid angle light evaluation
 
 ### Optimization TODO
