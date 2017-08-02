@@ -22,9 +22,10 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 -------------------------------------------------------
 Last week was all about finding the bug in the light tree. Now that it is fixed (https://github.com/gospodnetic/appleseed/wiki/July-24th-July-28th#bug-a-bug-bug-fixed), it is time to refactor the light tree code and loose some of the brain wrecking logic and polymorphism (which I was quite fond of...).
 
-### Currently working on:
-* get rid of LightSource altogether
-* have _one_ index into the vectors of collected lights & emitting triangles
-* factorize the code that collects lights & emitting triangles
+* Light tree returns one light source index, which we use according to the light type
+* Got rid of the `LightSource` polymorphic class altogether
 
+### Currently working on:
+
+* factorize the code that collects lights & emitting triangles
 * adding projected solid angle light evaluation
