@@ -29,3 +29,9 @@ Last week was all about finding the bug in the light tree. Now that it is fixed 
 
 * factorize the code that collects lights & emitting triangles
 * adding projected solid angle light evaluation
+
+### Optimization TODO
+
+* Store items within the `LightTree` nodes
+* Store bbox node info within the node itself
+* Reduce number of variables set by `recursive_node_update()` (i.e. variables which can be set during the building time)
