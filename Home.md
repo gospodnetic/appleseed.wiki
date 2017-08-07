@@ -45,3 +45,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * Store items within the `LightTree` nodes
 * Store bbox node info within the node itself
 * Reduce number of variables set by `recursive_node_update()` (i.e. variables which can be set during the building time)
+
+### Collection of useful papers
+
+* [A Spherical Cap Preserving Parameterization for Spherical Distributions, 2017](http://onrendering.com/data/papers/pivot.pdf)
