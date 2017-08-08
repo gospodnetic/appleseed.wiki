@@ -29,10 +29,14 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 * Psychopath doesn't have MIS implemented
 * Shading point in `pathvertex` can only provide point on the surface to be evaluated, but not the `ShadingPoint` hit before
-    - likely, we will have to shoot a ray in reverse from that point to obtain the required `ShadingPoint`
+    - both `DirectLightIntegrator` and `PathTracer` have knowledge about the parent shading point, we just need to expose it to the `PathVertex`
+    - I am currently working on it, but it seems that I am missing a condition when assigning it so I get an assertion error right now
+
 
 ### Currently working on:
 
+* Use parent shading point in `DirectLightIntegrator` and `PathTracer`
+* use `ShadingPoint` instead of a regular point in node evaluation
 * adding projected solid angle light evaluation
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
@@ -49,3 +53,4 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 ### Collection of useful papers
 
 * [A Spherical Cap Preserving Parameterization for Spherical Distributions, 2017](http://onrendering.com/data/papers/pivot.pdf)
+[Importance Sampling of Many Lights With Adaptive Tree Splitting](https://sites.google.com/site/ckulla/home/many-lights)
