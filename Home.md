@@ -42,7 +42,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 ### Currently working on:
 
-* debugging edge case output from `sub_hemispherical_light_source_contribution()` when node probabilities `p1` and `p2` are of similar values with different signs
+* debugging edge case output from `sub_hemispherical_light_source_contribution()` when node probabilities `p1` and `p2` are of similar values with different signs which is illegal!
 e.g.
 ```
 approx_contribution p1:   -5.144703
