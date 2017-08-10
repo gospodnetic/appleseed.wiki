@@ -32,12 +32,25 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     - both `DirectLightIntegrator` and `PathTracer` have knowledge about the parent shading point, we just need to expose it to the `PathVertex`
     - I am currently working on it, but it seems that I am missing a condition when assigning it so I get an assertion error right now
 
+* Store all shading points of a single path into a memory arena within the PathTracer
+* Store last parent shading point
+* Expose the parent shading point to the `PathVertex`
+
+* use `ShadingPoint` instead of a regular point in node evaluation
+* Use parent shading point for `evaluate_pdf` both in `DirectLightIntegrator` and `PathTracer`
+* added projected solid angle light evaluation
 
 ### Currently working on:
 
-* Use parent shading point in `DirectLightIntegrator` and `PathTracer`
-* use `ShadingPoint` instead of a regular point in node evaluation
-* adding projected solid angle light evaluation
+* debugging edge case output from `sub_hemispherical_light_source_contribution()` when node probabilities `p1` and `p2` are of similar values with different signs
+e.g.
+```
+approx_contribution p1:   -5.144703
+approx contribution p2:    5.185083
+                 total:    0.040380
+                    p1:   -127.405693
+                    p2:    128.405701
+```
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
