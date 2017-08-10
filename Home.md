@@ -51,6 +51,7 @@ approx contribution p2:    5.185083
                     p1:   -127.405693
                     p2:    128.405701
 ```
+* The bug is introduced with the solid angle eval approach, I am likely missing a sign somewhere
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
