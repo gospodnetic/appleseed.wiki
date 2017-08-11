@@ -52,6 +52,31 @@ approx contribution p2:    5.185083
                     p2:    128.405701
 ```
 * The bug is introduced with the solid angle eval approach, I am likely missing a sign somewhere
+* FIX: handle an edge case where a negative 0 is returned
+
+<table>
+<th>
+    <td colspan="2" align="center">Light tree with hemispherical light source approximation</td>
+</th>
+<tr>
+    <td colspan="2" align="center">converging 30s</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/CmGRsRq.png"></td>
+    <td><img src="http://i.imgur.com/xfsWbhe.png"></td>
+</tr>
+<tr>
+    <td colspan="2" align="center">converging 1min</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/U3P4AF3.png"></td>
+    <td><img src="http://i.imgur.com/O0NQA6H.png"></td>
+</tr>
+</table>
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
