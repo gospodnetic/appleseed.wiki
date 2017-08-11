@@ -95,6 +95,25 @@ approx contribution p2:    5.185083
 </tr>
 </table>
 
+<table>
+<tr>
+    <th colspan="2" align="center">NPL-EMT mixed evaluation</th>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">lightTree</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">converging</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/6W7Nczw.png"></td>
+    <td><img src="http://i.imgur.com/4etKg0m.png"></td>
+</tr>
+</table>
+
+The new hemispherical approximation produces a defect in rendering with the EMT-NPL scene. (shadow to light transition on the sphere)
+
 ### Currently working on:
 LightTree seem to be working a bit slower than the CDF approach for small number of light sources.
 
