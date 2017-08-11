@@ -78,6 +78,23 @@ approx contribution p2:    5.185083
 </tr>
 </table>
 
+<table>
+<tr>
+    <th colspan="2" align="center">Light Tree node evaluation comparison</th>
+</tr>
+<tr>
+    <td align="center">Squared distance</td>
+    <td align="center">Hemispherical light approximation</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">25spp</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/zVEYU98.png"></td>
+    <td><img src="http://i.imgur.com/57FbTVC.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 LightTree seem to be working a bit slower than the CDF approach for small number of light sources.
 
