@@ -55,6 +55,8 @@ approx contribution p2:    5.185083
 * FIX: handle an edge case where a negative 0 is returned
 
 <table>
+<col width=50%>
+<col width=50%>
 <tr>
     <th colspan="2" align="center">Light tree with hemispherical light source approximation</th>
 </tr>
