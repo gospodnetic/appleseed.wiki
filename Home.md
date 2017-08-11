@@ -140,4 +140,4 @@ LightTree seem to be working a bit slower than the CDF approach for small number
 ### Collection of useful papers
 
 * [A Spherical Cap Preserving Parameterization for Spherical Distributions, 2017](http://onrendering.com/data/papers/pivot.pdf)
-[Importance Sampling of Many Lights With Adaptive Tree Splitting](https://sites.google.com/site/ckulla/home/many-lights)
+* [Importance Sampling of Many Lights With Adaptive Tree Splitting](https://sites.google.com/site/ckulla/home/many-lights)
