@@ -78,6 +78,14 @@ approx contribution p2:    5.185083
 </tr>
 </table>
 
+### Currently working on:
+LightTree seem to be working a bit slower than the CDF approach for small number of light sources.
+
+* Produce many light test scenes
+  - many NPL light sources
+  - many EMT light sources
+  - many mixed light sources
+* Compare rendering times with growth of light source numbers
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
