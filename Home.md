@@ -49,8 +49,8 @@ approx contribution p2:    5.185083
                     p1:   -127.405693
                     p2:    128.405701
 ```
-* The bug is introduced with the solid angle eval approach, I am likely missing a sign somewhere
-* FIX: handle an edge case where a negative 0 is returned
+  * The bug was introduced with the solid angle eval approach
+  * FIX: handle an edge case where a negative 0 is returned
 
 <table>
 <col width=50%>
