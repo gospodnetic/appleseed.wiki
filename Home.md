@@ -115,6 +115,7 @@ approx contribution p2:    5.185083
 The new hemispherical approximation produces a defect in rendering with the EMT-NPL scene. (shadow to light transition on the sphere)
 
 * Built an many EMT light test scene containing 50,340 EMTs
+  - use of LightTree reduces noise at 16spp but doesn't offer speed improvement
 
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
