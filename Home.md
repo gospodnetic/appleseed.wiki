@@ -172,6 +172,24 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
 </tr>
 </table>
 
+<table>
+<tr>
+    <th align="center">SAH partitioner test 4x16 triangles</th>
+</tr>
+<tr>
+    <td align="center">Middle partitioner</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/gUqbqvx.png"></td>
+</tr>
+<tr>
+    <td align="center">SAH partitioner</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/Duw5Q88.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
 * Add reference in the code to the used article
