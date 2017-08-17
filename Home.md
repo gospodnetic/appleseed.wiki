@@ -148,6 +148,29 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
   - `SAHPartitioner` does not produce correct result because it doesn't force the split for overlapping bboxes
   - Such behavior results with multiple EMTs being stored in a single node and makes the rendering incorrect because some lights get completely ignored.
 
+<table>
+<tr>
+    <th align="center">SAH partitioner test</th>
+</tr>
+<tr>
+    <td align="center">Middle partitioner</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/5vX9BjP.png"></td>
+</tr>
+<tr>
+    <td align="center">Median partitioner</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/bBii74m.png"></td>
+</tr>
+<tr>
+    <td align="center">SAH partitioner</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/KDQu6EW.png"></td>
+</tr>
+</table>
 
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
