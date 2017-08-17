@@ -117,10 +117,6 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
 * Built an many EMT light test scene containing 50,340 EMTs
   - use of LightTree reduces noise at 16spp but doesn't offer speed improvement
 
-* Tested `SAHPartitioner` with the current LightTree
-  - `SAHPartitioner` does not produce correct result because it doesn't force the split for overlapping bboxes
-  - Such behavior results with multiple EMTs being stored in a single node and makes the rendering incorrect because some lights get completely ignored.
-
 <table>
 <tr>
     <th colspan="2" align="center">Appleseed basement workshop scene</th>
@@ -147,6 +143,11 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
     <td align="center"><img src="http://i.imgur.com/QmoFanU.png"></td>
 </tr>
 </table>
+
+* Tested `SAHPartitioner` with the current LightTree
+  - `SAHPartitioner` does not produce correct result because it doesn't force the split for overlapping bboxes
+  - Such behavior results with multiple EMTs being stored in a single node and makes the rendering incorrect because some lights get completely ignored.
+
 
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
