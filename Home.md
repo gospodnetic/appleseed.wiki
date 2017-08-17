@@ -190,7 +190,17 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
 </tr>
 </table>
 
+* Discussed BVH partitioning significance with Franz and Esteban
+  - we decided to implement a new partitioner for the `LightTree`
+
+* `LightTreePartitioner`
+  - partitions lights based on:
+    - surface
+    - intensity
+    - orientation
+
 ### Currently working on:
+* Implement proprietary LightTree partitioner
 * FIX the rendering artefact in the EMT-NPL scene
 * Add reference in the code to the used article
 
