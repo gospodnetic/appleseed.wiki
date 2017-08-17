@@ -193,31 +193,14 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
 EMT light probabilities for a single pixel nest to the EMT:
 ```
 SAH
-1) 114 154; 7 nodes; depth 2
+114 154; 7 nodes; depth 2
 Light 0 probability: 0.027587
 Light 8 probability: 0.823177
 Light 4 probability: 0.054348
 Light 12 probability: 0.094887
 
-Middle; 31 nodes; depth 4
-1) 114 154
-Node probability: 0.182459
-Node probability: 0.182459
-Node probability: 0.182459
-Node probability: 0.182459
-Node probability: 0.005443
-Node probability: 0.005443
-Node probability: 0.005443
-Node probability: 0.005443
-Node probability: 0.043488
-Node probability: 0.043488
-Node probability: 0.043488
-Node probability: 0.043488
-Node probability: 0.018610
-Node probability: 0.018610
-Node probability: 0.018610
-Node probability: 0.018610
-
+Middle
+114 154; 31 nodes; depth 4
 ``` 
 
 * Discussed BVH partitioning significance with Franz and Esteban
