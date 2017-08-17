@@ -117,6 +117,37 @@ The new hemispherical approximation produces a defect in rendering with the EMT-
 * Built an many EMT light test scene containing 50,340 EMTs
   - use of LightTree reduces noise at 16spp but doesn't offer speed improvement
 
+* Tested `SAHPartitioner` with the current LightTree
+  - `SAHPartitioner` does not produce correct result because it doesn't force the split for overlapping bboxes
+  - Such behavior results with multiple EMTs being stored in a single node and makes the rendering incorrect because some lights get completely ignored.
+
+<table>
+<tr>
+    <th colspan="2" align="center">Appleseed basement workshop scene</th>
+</tr>
+<tr>
+    <td colspan="2" align="center"><img src="http://i.imgur.com/E5JmtQn.png"></td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LightTree</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">16spp</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/VUaOGGN.png"></td>
+    <td align="center"><img src="http://i.imgur.com/cUUhGD3.png"></td>
+</tr>
+<tr>
+    <td colspan="2" align="center">Converging 1 min</td>
+</tr>
+<tr>
+    <td align="center"><img src="http://i.imgur.com/4LbK7Gg.png"></td>
+    <td align="center"><img src="http://i.imgur.com/QmoFanU.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
 * Add reference in the code to the used article
@@ -127,7 +158,6 @@ LightTree seem to be working a bit slower than the CDF approach for small number
   - many NPL light sources
   - many EMT light sources
   - many mixed light sources
-* Compare rendering times with growth of light source numbers
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
