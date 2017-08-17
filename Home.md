@@ -114,9 +114,11 @@ approx contribution p2:    5.185083
 
 The new hemispherical approximation produces a defect in rendering with the EMT-NPL scene. (shadow to light transition on the sphere)
 
+* Built an many EMT light test scene containing 50,340 EMTs
+
 ### Currently working on:
 * FIX the rendering artefact in the EMT-NPL scene
-* Add reference in the code to the used article 
+* Add reference in the code to the used article
 
 LightTree seem to be working a bit slower than the CDF approach for small number of light sources.
 
