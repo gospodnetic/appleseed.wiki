@@ -70,6 +70,9 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 [Nathan's LightTree tests](https://github.com/gospodnetic/appleseed/wiki/July-10th---14th)
 
 <table>
+<col width=20%>
+<col width=40%>
+<col width=40%>
 <tr>
     <th colspan="3" align="center">Appleseed2Psychopath comparison</th>
 </tr>
