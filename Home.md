@@ -46,6 +46,27 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+<table>
+<tr>
+    <th colspan="2" align="center">Squared distance node prob evaluation</th>
+</tr>
+<tr>
+    <td colspan="2" align="center">converging 1s</td>
+</tr>
+<tr>
+    <td>LT + SAH partitioner</td>
+    <td><img src="http://i.imgur.com/GQVHk6S.png"></td>
+</tr>
+<tr>
+    <td>LT + Middle partitioner</td>
+    <td><img src="http://i.imgur.com/Ek8lLdr.png"></td>
+</tr>
+<tr>
+    <td>CDF</td>
+    <td><img src="http://i.imgur.com/7ZtORee.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
