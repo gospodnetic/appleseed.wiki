@@ -28,7 +28,23 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 -------------------------------------------------------
 
 * SAH partitioner without split stop
-* Result comparison
+<table>
+<tr>
+    <th colspan="2" align="center">SAH partitioner without the split cost stop - comparison</th>
+</tr>
+<tr>
+    <td>SAH + squared distance</td>
+    <td><img src="http://i.imgur.com/Z5aKUBa.png"></td>
+</tr>
+<tr>
+    <td>SAH + solid angle</td>
+    <td><img src="http://i.imgur.com/4AIlyiy.png"></td>
+</tr>
+<tr>
+    <td>CDF</td>
+    <td><img src="http://i.imgur.com/zu4QgeN.png"></td>
+</tr>
+</table>
 
 ### Currently working on:
 * Implement proprietary LightTree partitioner
