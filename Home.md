@@ -178,6 +178,10 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+* FIX the rendering artifact in the EMT-NPL scene
+  - source of the problem was that the contribution returned zero contribution for some cases, which would cause the overall light probability to be zero as well
+  - fixed it by returning value slightly greater than zero
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
@@ -189,11 +193,6 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * Produce many light test scenes
   - many NPL light sources
   - many mixed light sources
-
-### TO DO:
-
-* FIX the rendering artifact in the EMT-NPL scene
-* Investigate why the SAH partitioner never performs the horizontal split for the 100x100 NPL scene
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
