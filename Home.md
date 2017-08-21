@@ -147,6 +147,37 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
  -
 ```
 
+* After modifying SAH to split along the longest dim:
+
+<table>
+<col width=50%>
+<col width=50%>
+<tr>
+    <th colspan="2" align="center">Appleseed 2 Psychopath longest dimension split SAH comparison</th>
+</tr>
+<tr>
+    <td align="center">Appleseed</td>
+    <td align="center">Psychopath</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">16spp</td>
+</tr>
+<tr>
+    <td colspan="2" align="center">SAH Partitioner + squared distance</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/5fGtox6.jpg"></td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_point.png"></td>
+</tr>
+<tr>
+    <td colspan="2" align="center">SAH Partitioner + solid angle</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/5EB447B.jpg"></td>
+    <td><img src="http://perm.cessen.com/2017/light_sampling/light_tree_100x100_sphere.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
