@@ -23,6 +23,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 10. [July 24<sup>th</sup> – July 28<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/July-24th-July-28th)
 
 11. [July 31<sup>st</sup> – August 4<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/July-31st-August-4th)
+
+12. & 13. [August 7<sup>th</sup> - August 18<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/7th-August---18th-August)
 -------------------------------------------------------
 
 * SAH partitioner without split stop
