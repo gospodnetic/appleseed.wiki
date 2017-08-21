@@ -182,6 +182,20 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
   - source of the problem was that the contribution returned zero contribution for some cases, which would cause the overall light probability to be zero as well
   - fixed it by returning value slightly greater than zero
 
+<table>
+<tr>
+    <th colspan="2" align="center">EMT-NPL scene</th>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td align="center">LightTree with hemispherical light approximation</td>
+</tr>
+<tr>
+    <td><img src="http://i.imgur.com/hXECLVT.png"></td>
+    <td><img src="http://i.imgur.com/4SpTuOM.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
