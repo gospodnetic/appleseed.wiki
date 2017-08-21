@@ -197,6 +197,30 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+* Improved sub-hemispherical light approximation
+  - in case of point being outside of the node, evaluate it using square distance light attenuation instead of surface area.
+
+<table>
+<tr>
+    <th colspan="2" align="center">Improved sub-hemispherical approx</th>
+</tr>
+<tr>
+    <td colspan="2" align="center">16spp</td>
+</tr>
+<tr>
+    <td align="center">CDF</td>
+    <td><img src="http://i.imgur.com/QNHc0uZ.png"></td>
+</tr>
+<tr>
+    <td align="center">Improved hemispherical light approx</td>
+    <td><img src="http://i.imgur.com/p8EuhgV.png"></td>
+</tr>
+<tr>
+    <td align="center">Hemispherical light approx</td>
+    <td><img src="http://i.imgur.com/akmrQJt.png"></td>
+</tr>
+</table>
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
