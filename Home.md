@@ -112,21 +112,25 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+* It seems that appleseed's and psychopath's SAH partitioners do not behave the same.
+  - I would expect it to behave very similar to middle partitioner in this case, where the lights are uniformly distributed over the scene, but it never performs the horizontal split
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
     - surface
     - intensity
     - orientation
-* FIX the rendering artefact in the EMT-NPL scene
 * Add reference in the code to the used article
-
-LightTree seem to be working a bit slower than the CDF approach for small number of light sources.
 
 * Produce many light test scenes
   - many NPL light sources
-  - many EMT light sources
   - many mixed light sources
+
+### TO DO:
+
+* FIX the rendering artifact in the EMT-NPL scene
+* Investigate why the SAH partitioner never performs the horizontal split for the 100x100 NPL scene
 
 ### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
 
