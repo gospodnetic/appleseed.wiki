@@ -115,6 +115,38 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 * It seems that appleseed's and psychopath's SAH partitioners do not behave the same.
   - I would expect it to behave very similar to middle partitioner in this case, where the lights are uniformly distributed over the scene, but it never performs the horizontal split
 
+* The partitioners did not behave the same because the surface of vertical bbox is smaller than the surface of the rectangular bbox (containing the same number of light sources) and therefore the partitioner was still not splitting along the longest dimension.
+
+```
+
+
+1 2 1
+-----
+*   *|   1
+     |   2
+*   *|   1
+     |   2
+*   *|   1
+     |   2
+*   *|   1
+
+ -----
+|*   *|
+|     | A = 4 * 4 = 16
+|*   *|
+ -----
+
+ -
+|*|
+| |
+|*|
+| | A = 10 * 1
+|*|
+| |
+|*|
+ -
+```
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
