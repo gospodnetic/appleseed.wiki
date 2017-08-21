@@ -178,6 +178,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+* Add reference in the code to the used article
 * FIX the rendering artifact in the EMT-NPL scene
   - source of the problem was that the contribution returned zero contribution for some cases, which would cause the overall light probability to be zero as well
   - fixed it by returning value slightly greater than zero
@@ -202,7 +203,6 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     - surface
     - intensity
     - orientation
-* Add reference in the code to the used article
 
 * Produce many light test scenes
   - many NPL light sources
