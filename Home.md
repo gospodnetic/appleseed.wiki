@@ -208,6 +208,23 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
     <td colspan="2" align="center">16spp</td>
 </tr>
 <tr>
+    <td align="center">Hemispherical light approx</td>
+    <td><img src="http://i.imgur.com/Ryu3xUM.jpg"></td>
+</tr>
+<tr>
+    <td align="center">Improved hemispherical light approx</td>
+    <td><img src="http://i.imgur.com/VWSqw28.png"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+    <th colspan="2" align="center">Improved sub-hemispherical approx</th>
+</tr>
+<tr>
+    <td colspan="2" align="center">16spp</td>
+</tr>
+<tr>
     <td align="center">CDF</td>
     <td><img src="http://i.imgur.com/QNHc0uZ.png"></td>
 </tr>
