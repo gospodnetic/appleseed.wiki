@@ -67,6 +67,8 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 </tr>
 </table>
 
+[Nathan's LightTree tests](https://github.com/gospodnetic/appleseed/wiki/July-10th---14th)
+
 ### Currently working on:
 * Implement proprietary LightTree partitioner
   - partitions lights based on:
