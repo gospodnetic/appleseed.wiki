@@ -8,7 +8,7 @@ Goal of the project is to integrate the new many-light sampling algorithm propos
 
 3. [June 5<sup>th</sup> - June 9<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-5th---June-9th)
 
-4. [June 12<sup>st</sup> – June 16<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-12st%E2%80%93June-16th)
+4. [June 12<sup>th</sup> – June 16<sup>th</sup>](https://github.com/gospodnetic/appleseed/wiki/June-12th%E2%80%93June-16th)
 
 5. [June 19<sup>th</sup> – June 23<sup>rd</sup>](https://github.com/gospodnetic/appleseed/wiki/June-19th-June-23rd)
 
