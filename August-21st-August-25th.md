@@ -209,3 +209,25 @@
     <td><img src="http://i.imgur.com/akmrQJt.png"></td>
 </tr>
 </table>
+
+### Currently working on:
+* Implement proprietary LightTree partitioner
+  - partitions lights based on:
+    - surface
+    - intensity
+    - orientation
+
+* Produce many light test scenes
+  - many NPL light sources
+  - many mixed light sources
+
+### Ideas on Implementing Light Tree Sampling Based on the Light Orientation
+
+* Cone of normals
+* K-means of children vertices
+
+### Optimization TODO
+
+* Store items within the `LightTree` nodes
+* Store bbox node info within the node itself
+* Reduce number of variables set by `recursive_node_update()` (i.e. variables which can be set during the building time)
