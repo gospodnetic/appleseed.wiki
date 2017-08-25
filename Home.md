@@ -30,7 +30,7 @@ Goal of the project was to integrate the new many-light sampling algorithm propo
 -------------------------------------------------------
 
 Beginning of an awesome cooperation!
-Make sure to read the [Final Report](https://medium.com/@petragospodneti/gsoc-2017-with-appleseedhq-cc5f33d04170#1ddb)
+Make sure to read the [Final Report](https://medium.com/@petragospodneti/gsoc-2017-with-appleseedhq-cc5f33d04170)
 
 
 ### Collection of useful papers
