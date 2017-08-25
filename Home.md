@@ -1,6 +1,6 @@
 # Google Summer of Code 2017
 # Weekly Report on Many-light Sampling Method
-Goal of the project is to integrate the new many-light sampling algorithm proposed by Nathan Veghdal
+Goal of the project was to integrate the new many-light sampling algorithm proposed by Nathan Veghdal
 
 1. [May 15<sup>th</sup> - May 30<sup>th</sup> (Community Bonding Period)](https://github.com/gospodnetic/appleseed/wiki/May-15th----May-30th-(Community-Bonding-Period))
 
